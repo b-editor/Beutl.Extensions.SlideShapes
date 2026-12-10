@@ -1,0 +1,33 @@
+<Project Sdk="Beutl.Extensibility.Sdk/2.0.0-preview.19">
+
+  <PropertyGroup>
+    <PackageId>Beutl.Extensions.SlideShapes</PackageId>
+    <Title>Slide Shapes</Title>
+    <Description>Adds the shapes of presentation software: polygons, stars and bursts, block arrows, line arrows, callouts, arcs and rings, rectangles with snipped corners, basic shapes, equation shapes, flowchart symbols and brackets.</Description>
+    <PackageTags>shape,shapes,arrow,callout,star,flowchart,図形,矢印,吹き出し,星,フローチャート</PackageTags>
+    <Version>0.1.0</Version>
+    <Authors>Yuto Terada</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RootNamespace>Beutl.Extensions.SlideShapes</RootNamespace>
+    <NeutralLanguage>en</NeutralLanguage>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReleaseNotes>First release: basic shapes, styled corner rectangles, polygons, stars and bursts, arcs and rings, block arrows, line arrows, callouts, equation shapes, flowchart symbols and brackets, with handles in the preview for callout tails, line arrow ends and arc angles.</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="icon.png" Pack="true" PackagePath="\" />
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Resources\Strings.resx">
+      <StronglyTypedFileName>$(IntermediateOutputPath)Strings.g.cs</StronglyTypedFileName>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>Beutl.Extensions.SlideShapes.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>Strings</StronglyTypedClassName>
+      <PublicClass>true</PublicClass>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

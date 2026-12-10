@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Adjustment" xml:space="preserve">
+    <value>調整</value>
+  </data>
+  <data name="Adjustment_Description" xml:space="preserve">
+    <value>プレゼンテーションソフトの黄色い調整ハンドルに相当し、50%が標準の形です。三角形の頂点の位置、平行四辺形の傾き、フレーム・ドーナツ・十字・チェックマークの太さ、立方体や円柱の奥行き、スマイルの口元、波の高さなどを変えます。</value>
+  </data>
+  <data name="ArcKind_BlockArc" xml:space="preserve">
+    <value>アーチ</value>
+  </data>
+  <data name="ArcKind_Chord" xml:space="preserve">
+    <value>弦</value>
+  </data>
+  <data name="ArcKind_CircularArrow" xml:space="preserve">
+    <value>円形矢印</value>
+  </data>
+  <data name="ArcKind_Pie" xml:space="preserve">
+    <value>扇形</value>
+  </data>
+  <data name="ArcShape" xml:space="preserve">
+    <value>円弧・扇形・リング</value>
+  </data>
+  <data name="ArcShape_LibraryDescription" xml:space="preserve">
+    <value>角度をアニメーションできる扇形、弦、リング、円形矢印。進捗リングや円グラフに（扇形、弦、アーチ、ドーナツ、円形矢印 / pie, arc, ring, progress）</value>
+  </data>
+  <data name="ArcThickness_Description" xml:space="preserve">
+    <value>アーチや円形矢印の帯の太さ（半径に対する割合）</value>
+  </data>
+  <data name="ArrowHeadStyle_Circle" xml:space="preserve">
+    <value>円</value>
+  </data>
+  <data name="ArrowHeadStyle_Diamond" xml:space="preserve">
+    <value>ひし形</value>
+  </data>
+  <data name="ArrowHeadStyle_None" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="ArrowHeadStyle_Open" xml:space="preserve">
+    <value>開いた矢印</value>
+  </data>
+  <data name="ArrowHeadStyle_Square" xml:space="preserve">
+    <value>四角</value>
+  </data>
+  <data name="ArrowHeadStyle_Stealth" xml:space="preserve">
+    <value>鋭角</value>
+  </data>
+  <data name="ArrowHeadStyle_Triangle" xml:space="preserve">
+    <value>三角</value>
+  </data>
+  <data name="BasicShape" xml:space="preserve">
+    <value>基本図形</value>
+  </data>
+  <data name="BasicShape_LibraryDescription" xml:space="preserve">
+    <value>三角形、平行四辺形、ハート、稲妻、雲、スマイルなどの基本図形（三角形、ハート、雲、月、太陽、円柱、立方体、フレーム、ドーナツ、チェックマーク / triangle, heart, cloud, check mark）</value>
+  </data>
+  <data name="BasicShapeKind_Bevel" xml:space="preserve">
+    <value>額縁</value>
+  </data>
+  <data name="BasicShapeKind_Can" xml:space="preserve">
+    <value>円柱</value>
+  </data>
+  <data name="BasicShapeKind_CheckMark" xml:space="preserve">
+    <value>チェックマーク</value>
+  </data>
+  <data name="BasicShapeKind_Cloud" xml:space="preserve">
+    <value>雲</value>
+  </data>
+  <data name="BasicShapeKind_Cross" xml:space="preserve">
+    <value>十字形</value>
+  </data>
+  <data name="BasicShapeKind_Cube" xml:space="preserve">
+    <value>直方体</value>
+  </data>
+  <data name="BasicShapeKind_DiagonalStripe" xml:space="preserve">
+    <value>斜め縞</value>
+  </data>
+  <data name="BasicShapeKind_Diamond" xml:space="preserve">
+    <value>ひし形</value>
+  </data>
+  <data name="BasicShapeKind_Donut" xml:space="preserve">
+    <value>ドーナツ</value>
+  </data>
+  <data name="BasicShapeKind_DoubleWave" xml:space="preserve">
+    <value>小波</value>
+  </data>
+  <data name="BasicShapeKind_FoldedCorner" xml:space="preserve">
+    <value>メモ</value>
+  </data>
+  <data name="BasicShapeKind_Frame" xml:space="preserve">
+    <value>フレーム</value>
+  </data>
+  <data name="BasicShapeKind_Heart" xml:space="preserve">
+    <value>ハート</value>
+  </data>
+  <data name="BasicShapeKind_Hexagon" xml:space="preserve">
+    <value>六角形</value>
+  </data>
+  <data name="BasicShapeKind_IsoscelesTriangle" xml:space="preserve">
+    <value>二等辺三角形</value>
+  </data>
+  <data name="BasicShapeKind_LightningBolt" xml:space="preserve">
+    <value>稲妻</value>
+  </data>
+  <data name="BasicShapeKind_LShape" xml:space="preserve">
+    <value>L字</value>
+  </data>
+  <data name="BasicShapeKind_Moon" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="BasicShapeKind_NoSymbol" xml:space="preserve">
+    <value>禁止マーク</value>
+  </data>
+  <data name="BasicShapeKind_Octagon" xml:space="preserve">
+    <value>八角形</value>
+  </data>
+  <data name="BasicShapeKind_Parallelogram" xml:space="preserve">
+    <value>平行四辺形</value>
+  </data>
+  <data name="BasicShapeKind_RightTriangle" xml:space="preserve">
+    <value>直角三角形</value>
+  </data>
+  <data name="BasicShapeKind_SmileyFace" xml:space="preserve">
+    <value>スマイル</value>
+  </data>
+  <data name="BasicShapeKind_Sun" xml:space="preserve">
+    <value>太陽</value>
+  </data>
+  <data name="BasicShapeKind_Teardrop" xml:space="preserve">
+    <value>涙形</value>
+  </data>
+  <data name="BasicShapeKind_Trapezoid" xml:space="preserve">
+    <value>台形</value>
+  </data>
+  <data name="BasicShapeKind_Wave" xml:space="preserve">
+    <value>波</value>
+  </data>
+  <data name="BlockArrowKind_Chevron" xml:space="preserve">
+    <value>山形</value>
+  </data>
+  <data name="BlockArrowKind_Down" xml:space="preserve">
+    <value>下矢印</value>
+  </data>
+  <data name="BlockArrowKind_Left" xml:space="preserve">
+    <value>左矢印</value>
+  </data>
+  <data name="BlockArrowKind_LeftRight" xml:space="preserve">
+    <value>左右矢印</value>
+  </data>
+  <data name="BlockArrowKind_LeftRightUp" xml:space="preserve">
+    <value>三方向矢印</value>
+  </data>
+  <data name="BlockArrowKind_Notched" xml:space="preserve">
+    <value>切り欠き矢印</value>
+  </data>
+  <data name="BlockArrowKind_Pentagon" xml:space="preserve">
+    <value>ホームベース</value>
+  </data>
+  <data name="BlockArrowKind_Quad" xml:space="preserve">
+    <value>四方向矢印</value>
+  </data>
+  <data name="BlockArrowKind_Right" xml:space="preserve">
+    <value>右矢印</value>
+  </data>
+  <data name="BlockArrowKind_Striped" xml:space="preserve">
+    <value>ストライプ矢印</value>
+  </data>
+  <data name="BlockArrowKind_Up" xml:space="preserve">
+    <value>上矢印</value>
+  </data>
+  <data name="BlockArrowKind_UpDown" xml:space="preserve">
+    <value>上下矢印</value>
+  </data>
+  <data name="BlockArrowShape" xml:space="preserve">
+    <value>ブロック矢印</value>
+  </data>
+  <data name="BlockArrowShape_LibraryDescription" xml:space="preserve">
+    <value>塗りつぶしの矢印。右・左・上・下・左右・上下・四方向・三方向・切り欠き・ストライプ・ホームベース・山形（矢印、シェブロン / block arrow, chevron）</value>
+  </data>
+  <data name="BracketKind_BracePair" xml:space="preserve">
+    <value>中かっこ（両側）</value>
+  </data>
+  <data name="BracketKind_BracketPair" xml:space="preserve">
+    <value>大かっこ（両側）</value>
+  </data>
+  <data name="BracketKind_LeftBrace" xml:space="preserve">
+    <value>左中かっこ</value>
+  </data>
+  <data name="BracketKind_LeftBracket" xml:space="preserve">
+    <value>左大かっこ</value>
+  </data>
+  <data name="BracketKind_RightBrace" xml:space="preserve">
+    <value>右中かっこ</value>
+  </data>
+  <data name="BracketKind_RightBracket" xml:space="preserve">
+    <value>右大かっこ</value>
+  </data>
+  <data name="BracketShape" xml:space="preserve">
+    <value>かっこ</value>
+  </data>
+  <data name="BracketShape_LibraryDescription" xml:space="preserve">
+    <value>大かっこと中かっこを、片側または両側で（かっこ、ブレース / bracket, brace）</value>
+  </data>
+  <data name="CalloutCornerRadius_Description" xml:space="preserve">
+    <value>角丸四角形の吹き出しの角の半径</value>
+  </data>
+  <data name="CalloutKind_Cloud" xml:space="preserve">
+    <value>雲形</value>
+  </data>
+  <data name="CalloutKind_Ellipse" xml:space="preserve">
+    <value>楕円</value>
+  </data>
+  <data name="CalloutKind_Rectangle" xml:space="preserve">
+    <value>四角形</value>
+  </data>
+  <data name="CalloutKind_RoundedRectangle" xml:space="preserve">
+    <value>角丸四角形</value>
+  </data>
+  <data name="CalloutShape" xml:space="preserve">
+    <value>吹き出し</value>
+  </data>
+  <data name="CalloutShape_LibraryDescription" xml:space="preserve">
+    <value>プレビュー上で先端をドラッグできる吹き出し。四角形、角丸四角形、楕円、雲形（吹き出し、セリフ、フキダシ / speech bubble, callout）</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>角の丸み</value>
+  </data>
+  <data name="CornerRectShape" xml:space="preserve">
+    <value>角を加工した四角形</value>
+  </data>
+  <data name="CornerRectShape_LibraryDescription" xml:space="preserve">
+    <value>角を丸める・切り取る・内側に丸める・切り欠く四角形。角ごとに大きさを変えられます（角丸四角形、角を切り取った四角形、ブローチ / rounded rectangle, snip corner, plaque）</value>
+  </data>
+  <data name="CornerSize" xml:space="preserve">
+    <value>角の大きさ</value>
+  </data>
+  <data name="CornerSize_Description" xml:space="preserve">
+    <value>角ごとの大きさ。0にした角は加工しません。</value>
+  </data>
+  <data name="CornerStyle" xml:space="preserve">
+    <value>角の形</value>
+  </data>
+  <data name="CornerStyle_Notch" xml:space="preserve">
+    <value>切り欠き</value>
+  </data>
+  <data name="CornerStyle_Round" xml:space="preserve">
+    <value>丸</value>
+  </data>
+  <data name="CornerStyle_Scoop" xml:space="preserve">
+    <value>内丸</value>
+  </data>
+  <data name="CornerStyle_Snip" xml:space="preserve">
+    <value>切り取り</value>
+  </data>
+  <data name="Curl" xml:space="preserve">
+    <value>曲がりの大きさ</value>
+  </data>
+  <data name="Curl_Description" xml:space="preserve">
+    <value>曲がる部分の大きさ（高さに対する割合）</value>
+  </data>
+  <data name="Curvature" xml:space="preserve">
+    <value>曲がり具合</value>
+  </data>
+  <data name="Curvature_Description" xml:space="preserve">
+    <value>線を横に曲げます。100%で中央が2点間の距離の半分だけずれます。</value>
+  </data>
+  <data name="EndAngle" xml:space="preserve">
+    <value>終了角度</value>
+  </data>
+  <data name="EndHead" xml:space="preserve">
+    <value>終点の形</value>
+  </data>
+  <data name="EndPoint" xml:space="preserve">
+    <value>終点</value>
+  </data>
+  <data name="EquationKind_Divide" xml:space="preserve">
+    <value>割る</value>
+  </data>
+  <data name="EquationKind_Equal" xml:space="preserve">
+    <value>等号</value>
+  </data>
+  <data name="EquationKind_Minus" xml:space="preserve">
+    <value>マイナス</value>
+  </data>
+  <data name="EquationKind_Multiply" xml:space="preserve">
+    <value>掛ける</value>
+  </data>
+  <data name="EquationKind_NotEqual" xml:space="preserve">
+    <value>不等号</value>
+  </data>
+  <data name="EquationKind_Plus" xml:space="preserve">
+    <value>プラス</value>
+  </data>
+  <data name="EquationShape" xml:space="preserve">
+    <value>数式記号</value>
+  </data>
+  <data name="EquationShape_LibraryDescription" xml:space="preserve">
+    <value>プラス、マイナス、掛ける、割る、等号、不等号の記号（数式、演算子 / plus, minus, math）</value>
+  </data>
+  <data name="EquationThickness_Description" xml:space="preserve">
+    <value>線の太さ（短い辺に対する割合）</value>
+  </data>
+  <data name="ExtensionDisplayName" xml:space="preserve">
+    <value>スライド図形</value>
+  </data>
+  <data name="FlowchartKind_AlternateProcess" xml:space="preserve">
+    <value>代替処理</value>
+  </data>
+  <data name="FlowchartKind_Card" xml:space="preserve">
+    <value>カード</value>
+  </data>
+  <data name="FlowchartKind_Collate" xml:space="preserve">
+    <value>照合</value>
+  </data>
+  <data name="FlowchartKind_Connector" xml:space="preserve">
+    <value>結合子</value>
+  </data>
+  <data name="FlowchartKind_Data" xml:space="preserve">
+    <value>データ</value>
+  </data>
+  <data name="FlowchartKind_Decision" xml:space="preserve">
+    <value>判断</value>
+  </data>
+  <data name="FlowchartKind_Delay" xml:space="preserve">
+    <value>遅延</value>
+  </data>
+  <data name="FlowchartKind_DirectAccessStorage" xml:space="preserve">
+    <value>直接アクセス記憶</value>
+  </data>
+  <data name="FlowchartKind_Display" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="FlowchartKind_Document" xml:space="preserve">
+    <value>書類</value>
+  </data>
+  <data name="FlowchartKind_Extract" xml:space="preserve">
+    <value>抜き出し</value>
+  </data>
+  <data name="FlowchartKind_InternalStorage" xml:space="preserve">
+    <value>内部記憶</value>
+  </data>
+  <data name="FlowchartKind_MagneticDisk" xml:space="preserve">
+    <value>磁気ディスク</value>
+  </data>
+  <data name="FlowchartKind_ManualInput" xml:space="preserve">
+    <value>手操作入力</value>
+  </data>
+  <data name="FlowchartKind_ManualOperation" xml:space="preserve">
+    <value>手作業</value>
+  </data>
+  <data name="FlowchartKind_Merge" xml:space="preserve">
+    <value>組合せ</value>
+  </data>
+  <data name="FlowchartKind_MultiDocument" xml:space="preserve">
+    <value>複数書類</value>
+  </data>
+  <data name="FlowchartKind_OffPageConnector" xml:space="preserve">
+    <value>他ページ結合子</value>
+  </data>
+  <data name="FlowchartKind_Or" xml:space="preserve">
+    <value>論理和</value>
+  </data>
+  <data name="FlowchartKind_PredefinedProcess" xml:space="preserve">
+    <value>定義済み処理</value>
+  </data>
+  <data name="FlowchartKind_Preparation" xml:space="preserve">
+    <value>準備</value>
+  </data>
+  <data name="FlowchartKind_Process" xml:space="preserve">
+    <value>処理</value>
+  </data>
+  <data name="FlowchartKind_PunchedTape" xml:space="preserve">
+    <value>せん孔テープ</value>
+  </data>
+  <data name="FlowchartKind_SequentialAccessStorage" xml:space="preserve">
+    <value>順次アクセス記憶</value>
+  </data>
+  <data name="FlowchartKind_Sort" xml:space="preserve">
+    <value>分類</value>
+  </data>
+  <data name="FlowchartKind_StoredData" xml:space="preserve">
+    <value>記憶データ</value>
+  </data>
+  <data name="FlowchartKind_SummingJunction" xml:space="preserve">
+    <value>和接合</value>
+  </data>
+  <data name="FlowchartKind_Terminator" xml:space="preserve">
+    <value>端子</value>
+  </data>
+  <data name="FlowchartShape" xml:space="preserve">
+    <value>フローチャート</value>
+  </data>
+  <data name="FlowchartShape_LibraryDescription" xml:space="preserve">
+    <value>処理、判断、データ、書類、端子、結合子などのフローチャート記号（フローチャート、図解 / flowchart, diagram）</value>
+  </data>
+  <data name="HeadLength" xml:space="preserve">
+    <value>矢じりの長さ</value>
+  </data>
+  <data name="HeadLength_Description" xml:space="preserve">
+    <value>矢じりの長さ（矢じりの幅に対する割合）</value>
+  </data>
+  <data name="HeadSize" xml:space="preserve">
+    <value>矢じりの大きさ</value>
+  </data>
+  <data name="HeadSize_Description" xml:space="preserve">
+    <value>矢じりの幅（線の太さに対する割合）</value>
+  </data>
+  <data name="HeadWidth" xml:space="preserve">
+    <value>矢じりの幅</value>
+  </data>
+  <data name="HeadWidth_Description" xml:space="preserve">
+    <value>矢じりの幅（矢印と直交する方向の枠の大きさに対する割合）。複数方向の矢印では、100%が短い辺の45%に当たります。</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>高さ</value>
+  </data>
+  <data name="InnerRadius" xml:space="preserve">
+    <value>内側の半径</value>
+  </data>
+  <data name="InnerRadius_Description" xml:space="preserve">
+    <value>頂点の間のくぼみの深さ（外側の半径に対する割合）</value>
+  </data>
+  <data name="Irregularity" xml:space="preserve">
+    <value>不規則さ</value>
+  </data>
+  <data name="Irregularity_Description" xml:space="preserve">
+    <value>頂点ごとの長さと角度をランダムにばらつかせて、爆発のような形にします</value>
+  </data>
+  <data name="KeepAspectRatio" xml:space="preserve">
+    <value>縦横比を保つ</value>
+  </data>
+  <data name="KeepAspectRatio_Description" xml:space="preserve">
+    <value>図形を正多角形のまま枠内に収めます。オフにすると枠いっぱいに引き伸ばします。</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="LibraryGroup" xml:space="preserve">
+    <value>スライド図形</value>
+  </data>
+  <data name="LibraryGroup_Description" xml:space="preserve">
+    <value>プレゼンテーションソフトにあるような図形（矢印、吹き出し、星、フローチャートなど）</value>
+  </data>
+  <data name="LineArrowShape" xml:space="preserve">
+    <value>線矢印</value>
+  </data>
+  <data name="LineArrowShape_LibraryDescription" xml:space="preserve">
+    <value>2点を結ぶ直線・曲線の矢印。プレビュー上で端点をドラッグできます（矢印、線、コネクタ、指し示す / arrow, line, connector）</value>
+  </data>
+  <data name="LineThickness" xml:space="preserve">
+    <value>線の太さ</value>
+  </data>
+  <data name="Points" xml:space="preserve">
+    <value>頂点の数</value>
+  </data>
+  <data name="PolygonShape" xml:space="preserve">
+    <value>多角形</value>
+  </data>
+  <data name="PolygonShape_LibraryDescription" xml:space="preserve">
+    <value>辺の数と角の丸みを指定できる正多角形（三角形、五角形、六角形、八角形 / polygon, pentagon, hexagon）</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>回転</value>
+  </data>
+  <data name="RoundCaps" xml:space="preserve">
+    <value>線端を丸める</value>
+  </data>
+  <data name="RoundCaps_Description" xml:space="preserve">
+    <value>矢じりのない端を丸くします</value>
+  </data>
+  <data name="RoundedEnds" xml:space="preserve">
+    <value>端を丸める</value>
+  </data>
+  <data name="RoundedEnds_Description" xml:space="preserve">
+    <value>アーチの両端を丸くします</value>
+  </data>
+  <data name="Seed" xml:space="preserve">
+    <value>シード</value>
+  </data>
+  <data name="ShaftThickness" xml:space="preserve">
+    <value>軸の太さ</value>
+  </data>
+  <data name="ShaftThickness_Description" xml:space="preserve">
+    <value>軸の太さ（矢じりの幅に対する割合）</value>
+  </data>
+  <data name="Sides" xml:space="preserve">
+    <value>辺の数</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="StarShape" xml:space="preserve">
+    <value>星・爆発</value>
+  </data>
+  <data name="StarShape_LibraryDescription" xml:space="preserve">
+    <value>頂点の数を自由に変えられる星と、不規則な爆発形（星、爆発、ギザギザ / star, explosion, burst）</value>
+  </data>
+  <data name="StartAngle" xml:space="preserve">
+    <value>開始角度</value>
+  </data>
+  <data name="StartAngle_Description" xml:space="preserve">
+    <value>12時の方向から時計回りに測った角度</value>
+  </data>
+  <data name="StartHead" xml:space="preserve">
+    <value>始点の形</value>
+  </data>
+  <data name="StartPoint" xml:space="preserve">
+    <value>始点</value>
+  </data>
+  <data name="SweepAngle" xml:space="preserve">
+    <value>弧の角度</value>
+  </data>
+  <data name="SweepAngle_Description" xml:space="preserve">
+    <value>開始角度から時計回りに伸びる角度。負の値で反時計回りになります。</value>
+  </data>
+  <data name="TailTip" xml:space="preserve">
+    <value>先端の位置</value>
+  </data>
+  <data name="TailTip_Description" xml:space="preserve">
+    <value>吹き出しの中心から見た先端の位置。プレビュー上のハンドルをドラッグして動かせます。</value>
+  </data>
+  <data name="TailWidth" xml:space="preserve">
+    <value>先端の根元の幅</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>太さ</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>幅</value>
+  </data>
+</root>
