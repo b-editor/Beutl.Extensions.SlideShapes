@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Adjustment" xml:space="preserve">
+    <value>调整</value>
+  </data>
+  <data name="Adjustment_Description" xml:space="preserve">
+    <value>相当于演示软件中的黄色调整控点，50% 为标准形状。可以改变三角形顶点的位置、平行四边形的倾斜、框架·圆环·十字形·对勾的粗细、立方体和圆柱的深度、笑脸的嘴形、波形的高度等。</value>
+  </data>
+  <data name="ArcKind_BlockArc" xml:space="preserve">
+    <value>空心弧</value>
+  </data>
+  <data name="ArcKind_Chord" xml:space="preserve">
+    <value>弦形</value>
+  </data>
+  <data name="ArcKind_CircularArrow" xml:space="preserve">
+    <value>环形箭头</value>
+  </data>
+  <data name="ArcKind_Pie" xml:space="preserve">
+    <value>扇形</value>
+  </data>
+  <data name="ArcShape" xml:space="preserve">
+    <value>弧形、扇形和圆环</value>
+  </data>
+  <data name="ArcShape_LibraryDescription" xml:space="preserve">
+    <value>角度可以做动画的扇形、弦形、圆环和环形箭头，适合用作进度环和饼图（扇形、弦形、空心弧、圆环、环形箭头 / pie, arc, ring, progress）</value>
+  </data>
+  <data name="ArcThickness_Description" xml:space="preserve">
+    <value>空心弧或环形箭头的粗细（相对于半径的百分比）</value>
+  </data>
+  <data name="ArrowHeadStyle_Circle" xml:space="preserve">
+    <value>圆形</value>
+  </data>
+  <data name="ArrowHeadStyle_Diamond" xml:space="preserve">
+    <value>菱形</value>
+  </data>
+  <data name="ArrowHeadStyle_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="ArrowHeadStyle_Open" xml:space="preserve">
+    <value>开放</value>
+  </data>
+  <data name="ArrowHeadStyle_Square" xml:space="preserve">
+    <value>方形</value>
+  </data>
+  <data name="ArrowHeadStyle_Stealth" xml:space="preserve">
+    <value>燕尾</value>
+  </data>
+  <data name="ArrowHeadStyle_Triangle" xml:space="preserve">
+    <value>三角</value>
+  </data>
+  <data name="BasicShape" xml:space="preserve">
+    <value>基本形状</value>
+  </data>
+  <data name="BasicShape_LibraryDescription" xml:space="preserve">
+    <value>三角形、平行四边形、心形、闪电、云形、笑脸等基本形状（三角形、心形、云、月亮、太阳、圆柱、立方体、框架、圆环、对勾 / triangle, heart, cloud, check mark）</value>
+  </data>
+  <data name="BasicShapeKind_Bevel" xml:space="preserve">
+    <value>棱台</value>
+  </data>
+  <data name="BasicShapeKind_Can" xml:space="preserve">
+    <value>圆柱形</value>
+  </data>
+  <data name="BasicShapeKind_CheckMark" xml:space="preserve">
+    <value>对勾</value>
+  </data>
+  <data name="BasicShapeKind_Cloud" xml:space="preserve">
+    <value>云形</value>
+  </data>
+  <data name="BasicShapeKind_Cross" xml:space="preserve">
+    <value>十字形</value>
+  </data>
+  <data name="BasicShapeKind_Cube" xml:space="preserve">
+    <value>立方体</value>
+  </data>
+  <data name="BasicShapeKind_DiagonalStripe" xml:space="preserve">
+    <value>斜纹</value>
+  </data>
+  <data name="BasicShapeKind_Diamond" xml:space="preserve">
+    <value>菱形</value>
+  </data>
+  <data name="BasicShapeKind_Donut" xml:space="preserve">
+    <value>同心圆</value>
+  </data>
+  <data name="BasicShapeKind_DoubleWave" xml:space="preserve">
+    <value>双波形</value>
+  </data>
+  <data name="BasicShapeKind_FoldedCorner" xml:space="preserve">
+    <value>折角形</value>
+  </data>
+  <data name="BasicShapeKind_Frame" xml:space="preserve">
+    <value>框架</value>
+  </data>
+  <data name="BasicShapeKind_Heart" xml:space="preserve">
+    <value>心形</value>
+  </data>
+  <data name="BasicShapeKind_Hexagon" xml:space="preserve">
+    <value>六边形</value>
+  </data>
+  <data name="BasicShapeKind_IsoscelesTriangle" xml:space="preserve">
+    <value>等腰三角形</value>
+  </data>
+  <data name="BasicShapeKind_LightningBolt" xml:space="preserve">
+    <value>闪电形</value>
+  </data>
+  <data name="BasicShapeKind_LShape" xml:space="preserve">
+    <value>L 形</value>
+  </data>
+  <data name="BasicShapeKind_Moon" xml:space="preserve">
+    <value>新月形</value>
+  </data>
+  <data name="BasicShapeKind_NoSymbol" xml:space="preserve">
+    <value>禁止符</value>
+  </data>
+  <data name="BasicShapeKind_Octagon" xml:space="preserve">
+    <value>八边形</value>
+  </data>
+  <data name="BasicShapeKind_Parallelogram" xml:space="preserve">
+    <value>平行四边形</value>
+  </data>
+  <data name="BasicShapeKind_RightTriangle" xml:space="preserve">
+    <value>直角三角形</value>
+  </data>
+  <data name="BasicShapeKind_SmileyFace" xml:space="preserve">
+    <value>笑脸</value>
+  </data>
+  <data name="BasicShapeKind_Sun" xml:space="preserve">
+    <value>太阳形</value>
+  </data>
+  <data name="BasicShapeKind_Teardrop" xml:space="preserve">
+    <value>泪滴形</value>
+  </data>
+  <data name="BasicShapeKind_Trapezoid" xml:space="preserve">
+    <value>梯形</value>
+  </data>
+  <data name="BasicShapeKind_Wave" xml:space="preserve">
+    <value>波形</value>
+  </data>
+  <data name="BlockArrowKind_Chevron" xml:space="preserve">
+    <value>V 形</value>
+  </data>
+  <data name="BlockArrowKind_Down" xml:space="preserve">
+    <value>下箭头</value>
+  </data>
+  <data name="BlockArrowKind_Left" xml:space="preserve">
+    <value>左箭头</value>
+  </data>
+  <data name="BlockArrowKind_LeftRight" xml:space="preserve">
+    <value>左右箭头</value>
+  </data>
+  <data name="BlockArrowKind_LeftRightUp" xml:space="preserve">
+    <value>丁字箭头</value>
+  </data>
+  <data name="BlockArrowKind_Notched" xml:space="preserve">
+    <value>燕尾形箭头</value>
+  </data>
+  <data name="BlockArrowKind_Pentagon" xml:space="preserve">
+    <value>五边形</value>
+  </data>
+  <data name="BlockArrowKind_Quad" xml:space="preserve">
+    <value>十字箭头</value>
+  </data>
+  <data name="BlockArrowKind_Right" xml:space="preserve">
+    <value>右箭头</value>
+  </data>
+  <data name="BlockArrowKind_Striped" xml:space="preserve">
+    <value>虚尾箭头</value>
+  </data>
+  <data name="BlockArrowKind_Up" xml:space="preserve">
+    <value>上箭头</value>
+  </data>
+  <data name="BlockArrowKind_UpDown" xml:space="preserve">
+    <value>上下箭头</value>
+  </data>
+  <data name="BlockArrowShape" xml:space="preserve">
+    <value>块状箭头</value>
+  </data>
+  <data name="BlockArrowShape_LibraryDescription" xml:space="preserve">
+    <value>填充的箭头：右、左、上、下、左右、上下、十字、丁字、燕尾形、虚尾、五边形和 V 形（块状箭头、V 形 / block arrow, chevron）</value>
+  </data>
+  <data name="BracketKind_BracePair" xml:space="preserve">
+    <value>双大括号</value>
+  </data>
+  <data name="BracketKind_BracketPair" xml:space="preserve">
+    <value>双方括号</value>
+  </data>
+  <data name="BracketKind_LeftBrace" xml:space="preserve">
+    <value>左大括号</value>
+  </data>
+  <data name="BracketKind_LeftBracket" xml:space="preserve">
+    <value>左方括号</value>
+  </data>
+  <data name="BracketKind_RightBrace" xml:space="preserve">
+    <value>右大括号</value>
+  </data>
+  <data name="BracketKind_RightBracket" xml:space="preserve">
+    <value>右方括号</value>
+  </data>
+  <data name="BracketShape" xml:space="preserve">
+    <value>括号</value>
+  </data>
+  <data name="BracketShape_LibraryDescription" xml:space="preserve">
+    <value>单个或成对的圆角方括号和大括号（括号、大括号 / bracket, brace）</value>
+  </data>
+  <data name="CalloutCornerRadius_Description" xml:space="preserve">
+    <value>圆角矩形标注的圆角半径</value>
+  </data>
+  <data name="CalloutKind_Cloud" xml:space="preserve">
+    <value>思想气泡</value>
+  </data>
+  <data name="CalloutKind_Ellipse" xml:space="preserve">
+    <value>椭圆</value>
+  </data>
+  <data name="CalloutKind_Rectangle" xml:space="preserve">
+    <value>矩形</value>
+  </data>
+  <data name="CalloutKind_RoundedRectangle" xml:space="preserve">
+    <value>圆角矩形</value>
+  </data>
+  <data name="CalloutShape" xml:space="preserve">
+    <value>标注</value>
+  </data>
+  <data name="CalloutShape_LibraryDescription" xml:space="preserve">
+    <value>可以在预览中拖动尾部尖端的对话气泡：矩形、圆角矩形、椭圆和云形（对话气泡、标注 / speech bubble, callout）</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>圆角半径</value>
+  </data>
+  <data name="CornerRectShape" xml:space="preserve">
+    <value>角部样式矩形</value>
+  </data>
+  <data name="CornerRectShape_LibraryDescription" xml:space="preserve">
+    <value>可将各角设为圆角、剪角、内凹或缺角的矩形，每个角可分别设置大小（圆角矩形、剪角矩形、缺角矩形 / rounded rectangle, snip corner, plaque）</value>
+  </data>
+  <data name="CornerSize" xml:space="preserve">
+    <value>角部大小</value>
+  </data>
+  <data name="CornerSize_Description" xml:space="preserve">
+    <value>每个角的大小。设为 0 的角保持直角。</value>
+  </data>
+  <data name="CornerStyle" xml:space="preserve">
+    <value>角部样式</value>
+  </data>
+  <data name="CornerStyle_Notch" xml:space="preserve">
+    <value>缺角</value>
+  </data>
+  <data name="CornerStyle_Round" xml:space="preserve">
+    <value>圆角</value>
+  </data>
+  <data name="CornerStyle_Scoop" xml:space="preserve">
+    <value>内凹</value>
+  </data>
+  <data name="CornerStyle_Snip" xml:space="preserve">
+    <value>剪角</value>
+  </data>
+  <data name="Curl" xml:space="preserve">
+    <value>弯曲大小</value>
+  </data>
+  <data name="Curl_Description" xml:space="preserve">
+    <value>弯曲部分的大小（相对于括号高度的百分比）</value>
+  </data>
+  <data name="Curvature" xml:space="preserve">
+    <value>弯曲度</value>
+  </data>
+  <data name="Curvature_Description" xml:space="preserve">
+    <value>使线条向侧面弯曲。为 100% 时，中点偏移两点间距离的一半。</value>
+  </data>
+  <data name="EndAngle" xml:space="preserve">
+    <value>结束角度</value>
+  </data>
+  <data name="EndHead" xml:space="preserve">
+    <value>终点箭头</value>
+  </data>
+  <data name="EndPoint" xml:space="preserve">
+    <value>终点</value>
+  </data>
+  <data name="EquationKind_Divide" xml:space="preserve">
+    <value>除号</value>
+  </data>
+  <data name="EquationKind_Equal" xml:space="preserve">
+    <value>等号</value>
+  </data>
+  <data name="EquationKind_Minus" xml:space="preserve">
+    <value>减号</value>
+  </data>
+  <data name="EquationKind_Multiply" xml:space="preserve">
+    <value>乘号</value>
+  </data>
+  <data name="EquationKind_NotEqual" xml:space="preserve">
+    <value>不等号</value>
+  </data>
+  <data name="EquationKind_Plus" xml:space="preserve">
+    <value>加号</value>
+  </data>
+  <data name="EquationShape" xml:space="preserve">
+    <value>公式形状</value>
+  </data>
+  <data name="EquationShape_LibraryDescription" xml:space="preserve">
+    <value>加号、减号、乘号、除号、等号和不等号（数学、运算符 / plus, minus, math）</value>
+  </data>
+  <data name="EquationThickness_Description" xml:space="preserve">
+    <value>笔画的粗细（相对于短边的百分比）</value>
+  </data>
+  <data name="ExtensionDisplayName" xml:space="preserve">
+    <value>幻灯片形状</value>
+  </data>
+  <data name="FlowchartKind_AlternateProcess" xml:space="preserve">
+    <value>可选过程</value>
+  </data>
+  <data name="FlowchartKind_Card" xml:space="preserve">
+    <value>卡片</value>
+  </data>
+  <data name="FlowchartKind_Collate" xml:space="preserve">
+    <value>对照</value>
+  </data>
+  <data name="FlowchartKind_Connector" xml:space="preserve">
+    <value>接点</value>
+  </data>
+  <data name="FlowchartKind_Data" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="FlowchartKind_Decision" xml:space="preserve">
+    <value>决策</value>
+  </data>
+  <data name="FlowchartKind_Delay" xml:space="preserve">
+    <value>延期</value>
+  </data>
+  <data name="FlowchartKind_DirectAccessStorage" xml:space="preserve">
+    <value>直接访问存储器</value>
+  </data>
+  <data name="FlowchartKind_Display" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="FlowchartKind_Document" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="FlowchartKind_Extract" xml:space="preserve">
+    <value>摘录</value>
+  </data>
+  <data name="FlowchartKind_InternalStorage" xml:space="preserve">
+    <value>内部贮存</value>
+  </data>
+  <data name="FlowchartKind_MagneticDisk" xml:space="preserve">
+    <value>磁盘</value>
+  </data>
+  <data name="FlowchartKind_ManualInput" xml:space="preserve">
+    <value>手动输入</value>
+  </data>
+  <data name="FlowchartKind_ManualOperation" xml:space="preserve">
+    <value>手动操作</value>
+  </data>
+  <data name="FlowchartKind_Merge" xml:space="preserve">
+    <value>合并</value>
+  </data>
+  <data name="FlowchartKind_MultiDocument" xml:space="preserve">
+    <value>多文档</value>
+  </data>
+  <data name="FlowchartKind_OffPageConnector" xml:space="preserve">
+    <value>离页连接符</value>
+  </data>
+  <data name="FlowchartKind_Or" xml:space="preserve">
+    <value>或者</value>
+  </data>
+  <data name="FlowchartKind_PredefinedProcess" xml:space="preserve">
+    <value>预定义过程</value>
+  </data>
+  <data name="FlowchartKind_Preparation" xml:space="preserve">
+    <value>准备</value>
+  </data>
+  <data name="FlowchartKind_Process" xml:space="preserve">
+    <value>过程</value>
+  </data>
+  <data name="FlowchartKind_PunchedTape" xml:space="preserve">
+    <value>资料带</value>
+  </data>
+  <data name="FlowchartKind_SequentialAccessStorage" xml:space="preserve">
+    <value>顺序访问存储器</value>
+  </data>
+  <data name="FlowchartKind_Sort" xml:space="preserve">
+    <value>排序</value>
+  </data>
+  <data name="FlowchartKind_StoredData" xml:space="preserve">
+    <value>库存数据</value>
+  </data>
+  <data name="FlowchartKind_SummingJunction" xml:space="preserve">
+    <value>汇总连接</value>
+  </data>
+  <data name="FlowchartKind_Terminator" xml:space="preserve">
+    <value>终止</value>
+  </data>
+  <data name="FlowchartShape" xml:space="preserve">
+    <value>流程图</value>
+  </data>
+  <data name="FlowchartShape_LibraryDescription" xml:space="preserve">
+    <value>流程图符号：过程、决策、数据、文档、终止、接点等（流程图、图示 / flowchart, diagram）</value>
+  </data>
+  <data name="HeadLength" xml:space="preserve">
+    <value>箭头长度</value>
+  </data>
+  <data name="HeadLength_Description" xml:space="preserve">
+    <value>箭头的长度（相对于箭头宽度的百分比）</value>
+  </data>
+  <data name="HeadSize" xml:space="preserve">
+    <value>箭头大小</value>
+  </data>
+  <data name="HeadSize_Description" xml:space="preserve">
+    <value>箭头的宽度（相对于线条粗细的百分比）</value>
+  </data>
+  <data name="HeadWidth" xml:space="preserve">
+    <value>箭头宽度</value>
+  </data>
+  <data name="HeadWidth_Description" xml:space="preserve">
+    <value>箭头的宽度（相对于与箭头垂直方向上框的大小的百分比）。在多向箭头中，100% 相当于短边的 45%。</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="InnerRadius" xml:space="preserve">
+    <value>内半径</value>
+  </data>
+  <data name="InnerRadius_Description" xml:space="preserve">
+    <value>顶点之间凹陷的深度（相对于外半径的百分比）</value>
+  </data>
+  <data name="Irregularity" xml:space="preserve">
+    <value>不规则度</value>
+  </data>
+  <data name="Irregularity_Description" xml:space="preserve">
+    <value>随机改变每个顶点的长度和角度，形成爆炸形</value>
+  </data>
+  <data name="KeepAspectRatio" xml:space="preserve">
+    <value>保持纵横比</value>
+  </data>
+  <data name="KeepAspectRatio_Description" xml:space="preserve">
+    <value>保持形状规则并使其适合框内。关闭后，形状会拉伸以填满框。</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="LibraryGroup" xml:space="preserve">
+    <value>幻灯片形状</value>
+  </data>
+  <data name="LibraryGroup_Description" xml:space="preserve">
+    <value>演示软件中的各种形状：箭头、标注、星形、流程图等</value>
+  </data>
+  <data name="LineArrowShape" xml:space="preserve">
+    <value>线条箭头</value>
+  </data>
+  <data name="LineArrowShape_LibraryDescription" xml:space="preserve">
+    <value>连接两点的直线或曲线箭头，可以在预览中拖动端点（箭头、线条、连接线、指示 / arrow, line, connector）</value>
+  </data>
+  <data name="LineThickness" xml:space="preserve">
+    <value>线条粗细</value>
+  </data>
+  <data name="Points" xml:space="preserve">
+    <value>顶点数</value>
+  </data>
+  <data name="PolygonShape" xml:space="preserve">
+    <value>多边形</value>
+  </data>
+  <data name="PolygonShape_LibraryDescription" xml:space="preserve">
+    <value>可设置边数和圆角的正多边形（三角形、五边形、六边形、八边形 / polygon, pentagon, hexagon）</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>旋转</value>
+  </data>
+  <data name="RoundCaps" xml:space="preserve">
+    <value>圆形线端</value>
+  </data>
+  <data name="RoundCaps_Description" xml:space="preserve">
+    <value>将没有箭头的端点变为圆形</value>
+  </data>
+  <data name="RoundedEnds" xml:space="preserve">
+    <value>圆形端点</value>
+  </data>
+  <data name="RoundedEnds_Description" xml:space="preserve">
+    <value>将空心弧的两端变为圆形</value>
+  </data>
+  <data name="Seed" xml:space="preserve">
+    <value>随机种子</value>
+  </data>
+  <data name="ShaftThickness" xml:space="preserve">
+    <value>箭身粗细</value>
+  </data>
+  <data name="ShaftThickness_Description" xml:space="preserve">
+    <value>箭身的粗细（相对于箭头宽度的百分比）</value>
+  </data>
+  <data name="Sides" xml:space="preserve">
+    <value>边数</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="StarShape" xml:space="preserve">
+    <value>星形和爆炸形</value>
+  </data>
+  <data name="StarShape_LibraryDescription" xml:space="preserve">
+    <value>可自由设置顶点数的星形，以及不规则的爆炸形（星形、爆炸、锯齿 / star, explosion, burst）</value>
+  </data>
+  <data name="StartAngle" xml:space="preserve">
+    <value>起始角度</value>
+  </data>
+  <data name="StartAngle_Description" xml:space="preserve">
+    <value>从 12 点方向开始按顺时针测量</value>
+  </data>
+  <data name="StartHead" xml:space="preserve">
+    <value>起点箭头</value>
+  </data>
+  <data name="StartPoint" xml:space="preserve">
+    <value>起点</value>
+  </data>
+  <data name="SweepAngle" xml:space="preserve">
+    <value>跨越角度</value>
+  </data>
+  <data name="SweepAngle_Description" xml:space="preserve">
+    <value>弧从起始角度按顺时针延伸的角度。负值表示逆时针。</value>
+  </data>
+  <data name="TailTip" xml:space="preserve">
+    <value>尾部尖端</value>
+  </data>
+  <data name="TailTip_Description" xml:space="preserve">
+    <value>尾部尖端相对于气泡中心的位置。可以在预览中拖动控点来移动它。</value>
+  </data>
+  <data name="TailWidth" xml:space="preserve">
+    <value>尾部宽度</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>粗细</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+</root>
