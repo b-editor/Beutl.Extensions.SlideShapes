@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Adjustment" xml:space="preserve">
+    <value>조정</value>
+  </data>
+  <data name="Adjustment_Description" xml:space="preserve">
+    <value>프레젠테이션 소프트웨어의 노란색 조정 핸들에 해당하며, 50%가 기본 모양입니다. 삼각형 꼭짓점의 위치, 평행 사변형의 기울기, 액자·도넛·십자형·체크 표시의 두께, 정육면체와 원통의 깊이, 웃는 얼굴의 입 모양, 물결의 높이 등을 바꿉니다.</value>
+  </data>
+  <data name="ArcKind_BlockArc" xml:space="preserve">
+    <value>막힌 원호</value>
+  </data>
+  <data name="ArcKind_Chord" xml:space="preserve">
+    <value>현</value>
+  </data>
+  <data name="ArcKind_CircularArrow" xml:space="preserve">
+    <value>원형 화살표</value>
+  </data>
+  <data name="ArcKind_Pie" xml:space="preserve">
+    <value>부채꼴</value>
+  </data>
+  <data name="ArcShape" xml:space="preserve">
+    <value>호·부채꼴·링</value>
+  </data>
+  <data name="ArcShape_LibraryDescription" xml:space="preserve">
+    <value>각도를 애니메이션할 수 있는 부채꼴, 현, 링, 원형 화살표입니다. 진행률 링이나 원그래프에 쓸 수 있습니다 (부채꼴, 현, 막힌 원호, 도넛, 원형 화살표 / pie, arc, ring, progress)</value>
+  </data>
+  <data name="ArcThickness_Description" xml:space="preserve">
+    <value>막힌 원호나 원형 화살표의 두께 (반지름에 대한 비율)</value>
+  </data>
+  <data name="ArrowHeadStyle_Circle" xml:space="preserve">
+    <value>원</value>
+  </data>
+  <data name="ArrowHeadStyle_Diamond" xml:space="preserve">
+    <value>다이아몬드</value>
+  </data>
+  <data name="ArrowHeadStyle_None" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="ArrowHeadStyle_Open" xml:space="preserve">
+    <value>열린 화살표</value>
+  </data>
+  <data name="ArrowHeadStyle_Square" xml:space="preserve">
+    <value>사각형</value>
+  </data>
+  <data name="ArrowHeadStyle_Stealth" xml:space="preserve">
+    <value>스텔스</value>
+  </data>
+  <data name="ArrowHeadStyle_Triangle" xml:space="preserve">
+    <value>삼각형</value>
+  </data>
+  <data name="BasicShape" xml:space="preserve">
+    <value>기본 도형</value>
+  </data>
+  <data name="BasicShape_LibraryDescription" xml:space="preserve">
+    <value>삼각형, 평행 사변형, 하트, 번개, 구름, 웃는 얼굴 등의 기본 도형 (삼각형, 하트, 구름, 달, 해, 원통, 정육면체, 액자, 도넛, 체크 표시 / triangle, heart, cloud, check mark)</value>
+  </data>
+  <data name="BasicShapeKind_Bevel" xml:space="preserve">
+    <value>빗면</value>
+  </data>
+  <data name="BasicShapeKind_Can" xml:space="preserve">
+    <value>원통형</value>
+  </data>
+  <data name="BasicShapeKind_CheckMark" xml:space="preserve">
+    <value>체크 표시</value>
+  </data>
+  <data name="BasicShapeKind_Cloud" xml:space="preserve">
+    <value>구름</value>
+  </data>
+  <data name="BasicShapeKind_Cross" xml:space="preserve">
+    <value>십자형</value>
+  </data>
+  <data name="BasicShapeKind_Cube" xml:space="preserve">
+    <value>정육면체</value>
+  </data>
+  <data name="BasicShapeKind_DiagonalStripe" xml:space="preserve">
+    <value>대각선 줄무늬</value>
+  </data>
+  <data name="BasicShapeKind_Diamond" xml:space="preserve">
+    <value>다이아몬드</value>
+  </data>
+  <data name="BasicShapeKind_Donut" xml:space="preserve">
+    <value>도넛</value>
+  </data>
+  <data name="BasicShapeKind_DoubleWave" xml:space="preserve">
+    <value>이중 물결</value>
+  </data>
+  <data name="BasicShapeKind_FoldedCorner" xml:space="preserve">
+    <value>모서리가 접힌 도형</value>
+  </data>
+  <data name="BasicShapeKind_Frame" xml:space="preserve">
+    <value>액자</value>
+  </data>
+  <data name="BasicShapeKind_Heart" xml:space="preserve">
+    <value>하트</value>
+  </data>
+  <data name="BasicShapeKind_Hexagon" xml:space="preserve">
+    <value>육각형</value>
+  </data>
+  <data name="BasicShapeKind_IsoscelesTriangle" xml:space="preserve">
+    <value>이등변 삼각형</value>
+  </data>
+  <data name="BasicShapeKind_LightningBolt" xml:space="preserve">
+    <value>번개</value>
+  </data>
+  <data name="BasicShapeKind_LShape" xml:space="preserve">
+    <value>L 도형</value>
+  </data>
+  <data name="BasicShapeKind_Moon" xml:space="preserve">
+    <value>달</value>
+  </data>
+  <data name="BasicShapeKind_NoSymbol" xml:space="preserve">
+    <value>없음 기호</value>
+  </data>
+  <data name="BasicShapeKind_Octagon" xml:space="preserve">
+    <value>팔각형</value>
+  </data>
+  <data name="BasicShapeKind_Parallelogram" xml:space="preserve">
+    <value>평행 사변형</value>
+  </data>
+  <data name="BasicShapeKind_RightTriangle" xml:space="preserve">
+    <value>직각 삼각형</value>
+  </data>
+  <data name="BasicShapeKind_SmileyFace" xml:space="preserve">
+    <value>웃는 얼굴</value>
+  </data>
+  <data name="BasicShapeKind_Sun" xml:space="preserve">
+    <value>해</value>
+  </data>
+  <data name="BasicShapeKind_Teardrop" xml:space="preserve">
+    <value>눈물 방울</value>
+  </data>
+  <data name="BasicShapeKind_Trapezoid" xml:space="preserve">
+    <value>사다리꼴</value>
+  </data>
+  <data name="BasicShapeKind_Wave" xml:space="preserve">
+    <value>물결</value>
+  </data>
+  <data name="BlockArrowKind_Chevron" xml:space="preserve">
+    <value>갈매기형 수장</value>
+  </data>
+  <data name="BlockArrowKind_Down" xml:space="preserve">
+    <value>아래쪽 화살표</value>
+  </data>
+  <data name="BlockArrowKind_Left" xml:space="preserve">
+    <value>왼쪽 화살표</value>
+  </data>
+  <data name="BlockArrowKind_LeftRight" xml:space="preserve">
+    <value>왼쪽/오른쪽 화살표</value>
+  </data>
+  <data name="BlockArrowKind_LeftRightUp" xml:space="preserve">
+    <value>세 방향 화살표</value>
+  </data>
+  <data name="BlockArrowKind_Notched" xml:space="preserve">
+    <value>톱니 모양의 오른쪽 화살표</value>
+  </data>
+  <data name="BlockArrowKind_Pentagon" xml:space="preserve">
+    <value>오각형</value>
+  </data>
+  <data name="BlockArrowKind_Quad" xml:space="preserve">
+    <value>네 방향 화살표</value>
+  </data>
+  <data name="BlockArrowKind_Right" xml:space="preserve">
+    <value>오른쪽 화살표</value>
+  </data>
+  <data name="BlockArrowKind_Striped" xml:space="preserve">
+    <value>줄무늬가 있는 오른쪽 화살표</value>
+  </data>
+  <data name="BlockArrowKind_Up" xml:space="preserve">
+    <value>위쪽 화살표</value>
+  </data>
+  <data name="BlockArrowKind_UpDown" xml:space="preserve">
+    <value>위쪽/아래쪽 화살표</value>
+  </data>
+  <data name="BlockArrowShape" xml:space="preserve">
+    <value>블록 화살표</value>
+  </data>
+  <data name="BlockArrowShape_LibraryDescription" xml:space="preserve">
+    <value>채워진 화살표: 오른쪽, 왼쪽, 위쪽, 아래쪽, 왼쪽/오른쪽, 위쪽/아래쪽, 네 방향, 세 방향, 톱니 모양, 줄무늬, 오각형, 갈매기형 수장 (블록 화살표, 갈매기형 / block arrow, chevron)</value>
+  </data>
+  <data name="BracketKind_BracePair" xml:space="preserve">
+    <value>양쪽 중괄호</value>
+  </data>
+  <data name="BracketKind_BracketPair" xml:space="preserve">
+    <value>양쪽 대괄호</value>
+  </data>
+  <data name="BracketKind_LeftBrace" xml:space="preserve">
+    <value>왼쪽 중괄호</value>
+  </data>
+  <data name="BracketKind_LeftBracket" xml:space="preserve">
+    <value>왼쪽 대괄호</value>
+  </data>
+  <data name="BracketKind_RightBrace" xml:space="preserve">
+    <value>오른쪽 중괄호</value>
+  </data>
+  <data name="BracketKind_RightBracket" xml:space="preserve">
+    <value>오른쪽 대괄호</value>
+  </data>
+  <data name="BracketShape" xml:space="preserve">
+    <value>괄호</value>
+  </data>
+  <data name="BracketShape_LibraryDescription" xml:space="preserve">
+    <value>한쪽 또는 양쪽의 둥근 대괄호와 중괄호 (괄호, 중괄호 / bracket, brace)</value>
+  </data>
+  <data name="CalloutCornerRadius_Description" xml:space="preserve">
+    <value>둥근 사각형 설명선의 모서리 반경</value>
+  </data>
+  <data name="CalloutKind_Cloud" xml:space="preserve">
+    <value>생각 구름</value>
+  </data>
+  <data name="CalloutKind_Ellipse" xml:space="preserve">
+    <value>타원</value>
+  </data>
+  <data name="CalloutKind_Rectangle" xml:space="preserve">
+    <value>사각형</value>
+  </data>
+  <data name="CalloutKind_RoundedRectangle" xml:space="preserve">
+    <value>둥근 사각형</value>
+  </data>
+  <data name="CalloutShape" xml:space="preserve">
+    <value>설명선</value>
+  </data>
+  <data name="CalloutShape_LibraryDescription" xml:space="preserve">
+    <value>미리 보기에서 꼬리 끝을 드래그할 수 있는 말풍선: 사각형, 둥근 사각형, 타원, 생각 구름 (말풍선, 설명선 / speech bubble, callout)</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>모서리 반경</value>
+  </data>
+  <data name="CornerRectShape" xml:space="preserve">
+    <value>모서리 가공 사각형</value>
+  </data>
+  <data name="CornerRectShape_LibraryDescription" xml:space="preserve">
+    <value>모서리를 둥글게, 잘라내기, 안쪽으로 둥글게, 홈 파기로 가공한 사각형입니다. 모서리마다 크기를 정할 수 있습니다 (둥근 사각형, 모서리 잘린 사각형, 액자 / rounded rectangle, snip corner, plaque)</value>
+  </data>
+  <data name="CornerSize" xml:space="preserve">
+    <value>모서리 크기</value>
+  </data>
+  <data name="CornerSize_Description" xml:space="preserve">
+    <value>모서리마다의 크기입니다. 0으로 둔 모서리는 각진 그대로입니다.</value>
+  </data>
+  <data name="CornerStyle" xml:space="preserve">
+    <value>모서리 모양</value>
+  </data>
+  <data name="CornerStyle_Notch" xml:space="preserve">
+    <value>홈</value>
+  </data>
+  <data name="CornerStyle_Round" xml:space="preserve">
+    <value>둥글게</value>
+  </data>
+  <data name="CornerStyle_Scoop" xml:space="preserve">
+    <value>안쪽으로 둥글게</value>
+  </data>
+  <data name="CornerStyle_Snip" xml:space="preserve">
+    <value>잘라내기</value>
+  </data>
+  <data name="Curl" xml:space="preserve">
+    <value>굽은 부분 크기</value>
+  </data>
+  <data name="Curl_Description" xml:space="preserve">
+    <value>굽은 부분의 크기 (괄호 높이에 대한 비율)</value>
+  </data>
+  <data name="Curvature" xml:space="preserve">
+    <value>휘어짐</value>
+  </data>
+  <data name="Curvature_Description" xml:space="preserve">
+    <value>선을 옆으로 휘게 합니다. 100%에서는 가운데가 두 점 사이 거리의 절반만큼 이동합니다.</value>
+  </data>
+  <data name="EndAngle" xml:space="preserve">
+    <value>끝 각도</value>
+  </data>
+  <data name="EndHead" xml:space="preserve">
+    <value>끝 화살촉</value>
+  </data>
+  <data name="EndPoint" xml:space="preserve">
+    <value>끝점</value>
+  </data>
+  <data name="EquationKind_Divide" xml:space="preserve">
+    <value>나누기 기호</value>
+  </data>
+  <data name="EquationKind_Equal" xml:space="preserve">
+    <value>등호</value>
+  </data>
+  <data name="EquationKind_Minus" xml:space="preserve">
+    <value>빼기 기호</value>
+  </data>
+  <data name="EquationKind_Multiply" xml:space="preserve">
+    <value>곱하기 기호</value>
+  </data>
+  <data name="EquationKind_NotEqual" xml:space="preserve">
+    <value>부등호</value>
+  </data>
+  <data name="EquationKind_Plus" xml:space="preserve">
+    <value>더하기 기호</value>
+  </data>
+  <data name="EquationShape" xml:space="preserve">
+    <value>수식 도형</value>
+  </data>
+  <data name="EquationShape_LibraryDescription" xml:space="preserve">
+    <value>더하기, 빼기, 곱하기, 나누기, 등호, 부등호 기호 (수식, 연산자 / plus, minus, math)</value>
+  </data>
+  <data name="EquationThickness_Description" xml:space="preserve">
+    <value>획의 두께 (짧은 변에 대한 비율)</value>
+  </data>
+  <data name="ExtensionDisplayName" xml:space="preserve">
+    <value>슬라이드 도형</value>
+  </data>
+  <data name="FlowchartKind_AlternateProcess" xml:space="preserve">
+    <value>대체 처리</value>
+  </data>
+  <data name="FlowchartKind_Card" xml:space="preserve">
+    <value>카드</value>
+  </data>
+  <data name="FlowchartKind_Collate" xml:space="preserve">
+    <value>대조</value>
+  </data>
+  <data name="FlowchartKind_Connector" xml:space="preserve">
+    <value>연결자</value>
+  </data>
+  <data name="FlowchartKind_Data" xml:space="preserve">
+    <value>데이터</value>
+  </data>
+  <data name="FlowchartKind_Decision" xml:space="preserve">
+    <value>판단</value>
+  </data>
+  <data name="FlowchartKind_Delay" xml:space="preserve">
+    <value>지연</value>
+  </data>
+  <data name="FlowchartKind_DirectAccessStorage" xml:space="preserve">
+    <value>직접 액세스 저장소</value>
+  </data>
+  <data name="FlowchartKind_Display" xml:space="preserve">
+    <value>표시</value>
+  </data>
+  <data name="FlowchartKind_Document" xml:space="preserve">
+    <value>문서</value>
+  </data>
+  <data name="FlowchartKind_Extract" xml:space="preserve">
+    <value>추출</value>
+  </data>
+  <data name="FlowchartKind_InternalStorage" xml:space="preserve">
+    <value>내부 저장소</value>
+  </data>
+  <data name="FlowchartKind_MagneticDisk" xml:space="preserve">
+    <value>자기 디스크</value>
+  </data>
+  <data name="FlowchartKind_ManualInput" xml:space="preserve">
+    <value>수동 입력</value>
+  </data>
+  <data name="FlowchartKind_ManualOperation" xml:space="preserve">
+    <value>수동 연산</value>
+  </data>
+  <data name="FlowchartKind_Merge" xml:space="preserve">
+    <value>병합</value>
+  </data>
+  <data name="FlowchartKind_MultiDocument" xml:space="preserve">
+    <value>여러 문서</value>
+  </data>
+  <data name="FlowchartKind_OffPageConnector" xml:space="preserve">
+    <value>페이지 연결자</value>
+  </data>
+  <data name="FlowchartKind_Or" xml:space="preserve">
+    <value>논리합</value>
+  </data>
+  <data name="FlowchartKind_PredefinedProcess" xml:space="preserve">
+    <value>미리 정의된 처리</value>
+  </data>
+  <data name="FlowchartKind_Preparation" xml:space="preserve">
+    <value>준비</value>
+  </data>
+  <data name="FlowchartKind_Process" xml:space="preserve">
+    <value>처리</value>
+  </data>
+  <data name="FlowchartKind_PunchedTape" xml:space="preserve">
+    <value>천공 테이프</value>
+  </data>
+  <data name="FlowchartKind_SequentialAccessStorage" xml:space="preserve">
+    <value>순차적 액세스 저장소</value>
+  </data>
+  <data name="FlowchartKind_Sort" xml:space="preserve">
+    <value>정렬</value>
+  </data>
+  <data name="FlowchartKind_StoredData" xml:space="preserve">
+    <value>저장 데이터</value>
+  </data>
+  <data name="FlowchartKind_SummingJunction" xml:space="preserve">
+    <value>가산 접합</value>
+  </data>
+  <data name="FlowchartKind_Terminator" xml:space="preserve">
+    <value>단말</value>
+  </data>
+  <data name="FlowchartShape" xml:space="preserve">
+    <value>순서도</value>
+  </data>
+  <data name="FlowchartShape_LibraryDescription" xml:space="preserve">
+    <value>순서도 기호: 처리, 판단, 데이터, 문서, 단말, 연결자 등 (순서도, 다이어그램 / flowchart, diagram)</value>
+  </data>
+  <data name="HeadLength" xml:space="preserve">
+    <value>화살촉 길이</value>
+  </data>
+  <data name="HeadLength_Description" xml:space="preserve">
+    <value>화살촉의 길이 (화살촉 너비에 대한 비율)</value>
+  </data>
+  <data name="HeadSize" xml:space="preserve">
+    <value>화살촉 크기</value>
+  </data>
+  <data name="HeadSize_Description" xml:space="preserve">
+    <value>화살촉의 너비 (선 두께에 대한 비율)</value>
+  </data>
+  <data name="HeadWidth" xml:space="preserve">
+    <value>화살촉 너비</value>
+  </data>
+  <data name="HeadWidth_Description" xml:space="preserve">
+    <value>화살촉의 너비 (화살표와 수직인 방향의 상자 크기에 대한 비율). 여러 방향 화살표에서는 100%가 짧은 변의 45%입니다.</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>높이</value>
+  </data>
+  <data name="InnerRadius" xml:space="preserve">
+    <value>안쪽 반지름</value>
+  </data>
+  <data name="InnerRadius_Description" xml:space="preserve">
+    <value>꼭짓점 사이가 들어간 깊이 (바깥 반지름에 대한 비율)</value>
+  </data>
+  <data name="Irregularity" xml:space="preserve">
+    <value>불규칙성</value>
+  </data>
+  <data name="Irregularity_Description" xml:space="preserve">
+    <value>꼭짓점마다 길이와 각도를 무작위로 바꿔 폭발 모양으로 만듭니다</value>
+  </data>
+  <data name="KeepAspectRatio" xml:space="preserve">
+    <value>가로세로 비율 유지</value>
+  </data>
+  <data name="KeepAspectRatio_Description" xml:space="preserve">
+    <value>도형을 정다각형 그대로 상자 안에 맞춥니다. 끄면 상자를 채우도록 늘입니다.</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>종류</value>
+  </data>
+  <data name="LibraryGroup" xml:space="preserve">
+    <value>슬라이드 도형</value>
+  </data>
+  <data name="LibraryGroup_Description" xml:space="preserve">
+    <value>프레젠테이션 소프트웨어의 도형: 화살표, 설명선, 별, 순서도 등</value>
+  </data>
+  <data name="LineArrowShape" xml:space="preserve">
+    <value>선 화살표</value>
+  </data>
+  <data name="LineArrowShape_LibraryDescription" xml:space="preserve">
+    <value>두 점을 잇는 직선·곡선 화살표입니다. 미리 보기에서 끝점을 드래그할 수 있습니다 (화살표, 선, 연결선, 가리키기 / arrow, line, connector)</value>
+  </data>
+  <data name="LineThickness" xml:space="preserve">
+    <value>선 두께</value>
+  </data>
+  <data name="Points" xml:space="preserve">
+    <value>꼭짓점 수</value>
+  </data>
+  <data name="PolygonShape" xml:space="preserve">
+    <value>다각형</value>
+  </data>
+  <data name="PolygonShape_LibraryDescription" xml:space="preserve">
+    <value>변의 수와 모서리의 둥글기를 지정할 수 있는 정다각형 (삼각형, 오각형, 육각형, 팔각형 / polygon, pentagon, hexagon)</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>회전</value>
+  </data>
+  <data name="RoundCaps" xml:space="preserve">
+    <value>선 끝을 둥글게</value>
+  </data>
+  <data name="RoundCaps_Description" xml:space="preserve">
+    <value>화살촉이 없는 끝을 둥글게 합니다</value>
+  </data>
+  <data name="RoundedEnds" xml:space="preserve">
+    <value>끝을 둥글게</value>
+  </data>
+  <data name="RoundedEnds_Description" xml:space="preserve">
+    <value>막힌 원호의 양 끝을 둥글게 합니다</value>
+  </data>
+  <data name="Seed" xml:space="preserve">
+    <value>시드</value>
+  </data>
+  <data name="ShaftThickness" xml:space="preserve">
+    <value>몸통 두께</value>
+  </data>
+  <data name="ShaftThickness_Description" xml:space="preserve">
+    <value>몸통의 두께 (화살촉 너비에 대한 비율)</value>
+  </data>
+  <data name="Sides" xml:space="preserve">
+    <value>변의 수</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="StarShape" xml:space="preserve">
+    <value>별·폭발</value>
+  </data>
+  <data name="StarShape_LibraryDescription" xml:space="preserve">
+    <value>꼭짓점 수를 자유롭게 바꿀 수 있는 별과 불규칙한 폭발 모양 (별, 폭발, 들쭉날쭉 / star, explosion, burst)</value>
+  </data>
+  <data name="StartAngle" xml:space="preserve">
+    <value>시작 각도</value>
+  </data>
+  <data name="StartAngle_Description" xml:space="preserve">
+    <value>12시 방향에서 시계 방향으로 잰 각도</value>
+  </data>
+  <data name="StartHead" xml:space="preserve">
+    <value>시작 화살촉</value>
+  </data>
+  <data name="StartPoint" xml:space="preserve">
+    <value>시작점</value>
+  </data>
+  <data name="SweepAngle" xml:space="preserve">
+    <value>호 각도</value>
+  </data>
+  <data name="SweepAngle_Description" xml:space="preserve">
+    <value>시작 각도에서 시계 방향으로 호가 이어지는 각도입니다. 음수이면 반시계 방향입니다.</value>
+  </data>
+  <data name="TailTip" xml:space="preserve">
+    <value>꼬리 끝</value>
+  </data>
+  <data name="TailTip_Description" xml:space="preserve">
+    <value>말풍선 중심에서 본 꼬리 끝의 위치입니다. 미리 보기에서 핸들을 드래그해 옮길 수 있습니다.</value>
+  </data>
+  <data name="TailWidth" xml:space="preserve">
+    <value>꼬리 너비</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>두께</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>너비</value>
+  </data>
+</root>

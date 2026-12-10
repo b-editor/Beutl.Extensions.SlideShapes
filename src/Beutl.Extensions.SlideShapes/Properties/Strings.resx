@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Adjustment" xml:space="preserve">
+    <value>Adjustment</value>
+  </data>
+  <data name="Adjustment_Description" xml:space="preserve">
+    <value>Adjusts the shape like the yellow handle in presentation software; 50% is the usual look. It moves the apex of a triangle, slants a parallelogram, thickens a frame, donut, cross or check mark, deepens a cube or can, bends the smile of a face, raises a wave and so on.</value>
+  </data>
+  <data name="ArcKind_BlockArc" xml:space="preserve">
+    <value>Block arc</value>
+  </data>
+  <data name="ArcKind_Chord" xml:space="preserve">
+    <value>Chord</value>
+  </data>
+  <data name="ArcKind_CircularArrow" xml:space="preserve">
+    <value>Circular arrow</value>
+  </data>
+  <data name="ArcKind_Pie" xml:space="preserve">
+    <value>Pie</value>
+  </data>
+  <data name="ArcShape" xml:space="preserve">
+    <value>Arc / Pie / Ring</value>
+  </data>
+  <data name="ArcShape_LibraryDescription" xml:space="preserve">
+    <value>Pies, chords, rings and circular arrows whose angles can be animated, such as progress rings and pie charts (pie, chord, block arc, donut, circular arrow)</value>
+  </data>
+  <data name="ArcThickness_Description" xml:space="preserve">
+    <value>The thickness of a block arc or a circular arrow, as a percentage of the radius</value>
+  </data>
+  <data name="ArrowHeadStyle_Circle" xml:space="preserve">
+    <value>Circle</value>
+  </data>
+  <data name="ArrowHeadStyle_Diamond" xml:space="preserve">
+    <value>Diamond</value>
+  </data>
+  <data name="ArrowHeadStyle_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="ArrowHeadStyle_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="ArrowHeadStyle_Square" xml:space="preserve">
+    <value>Square</value>
+  </data>
+  <data name="ArrowHeadStyle_Stealth" xml:space="preserve">
+    <value>Stealth</value>
+  </data>
+  <data name="ArrowHeadStyle_Triangle" xml:space="preserve">
+    <value>Triangle</value>
+  </data>
+  <data name="BasicShape" xml:space="preserve">
+    <value>Basic Shape</value>
+  </data>
+  <data name="BasicShape_LibraryDescription" xml:space="preserve">
+    <value>Triangles, parallelograms, hearts, lightning bolts, clouds, smiley faces and other basic shapes (triangle, heart, cloud, moon, sun, cylinder, cube, frame, donut, check mark)</value>
+  </data>
+  <data name="BasicShapeKind_Bevel" xml:space="preserve">
+    <value>Bevel</value>
+  </data>
+  <data name="BasicShapeKind_Can" xml:space="preserve">
+    <value>Can</value>
+  </data>
+  <data name="BasicShapeKind_CheckMark" xml:space="preserve">
+    <value>Check mark</value>
+  </data>
+  <data name="BasicShapeKind_Cloud" xml:space="preserve">
+    <value>Cloud</value>
+  </data>
+  <data name="BasicShapeKind_Cross" xml:space="preserve">
+    <value>Cross</value>
+  </data>
+  <data name="BasicShapeKind_Cube" xml:space="preserve">
+    <value>Cube</value>
+  </data>
+  <data name="BasicShapeKind_DiagonalStripe" xml:space="preserve">
+    <value>Diagonal stripe</value>
+  </data>
+  <data name="BasicShapeKind_Diamond" xml:space="preserve">
+    <value>Diamond</value>
+  </data>
+  <data name="BasicShapeKind_Donut" xml:space="preserve">
+    <value>Donut</value>
+  </data>
+  <data name="BasicShapeKind_DoubleWave" xml:space="preserve">
+    <value>Double wave</value>
+  </data>
+  <data name="BasicShapeKind_FoldedCorner" xml:space="preserve">
+    <value>Folded corner</value>
+  </data>
+  <data name="BasicShapeKind_Frame" xml:space="preserve">
+    <value>Frame</value>
+  </data>
+  <data name="BasicShapeKind_Heart" xml:space="preserve">
+    <value>Heart</value>
+  </data>
+  <data name="BasicShapeKind_Hexagon" xml:space="preserve">
+    <value>Hexagon</value>
+  </data>
+  <data name="BasicShapeKind_IsoscelesTriangle" xml:space="preserve">
+    <value>Isosceles triangle</value>
+  </data>
+  <data name="BasicShapeKind_LightningBolt" xml:space="preserve">
+    <value>Lightning bolt</value>
+  </data>
+  <data name="BasicShapeKind_LShape" xml:space="preserve">
+    <value>L-shape</value>
+  </data>
+  <data name="BasicShapeKind_Moon" xml:space="preserve">
+    <value>Moon</value>
+  </data>
+  <data name="BasicShapeKind_NoSymbol" xml:space="preserve">
+    <value>"No" symbol</value>
+  </data>
+  <data name="BasicShapeKind_Octagon" xml:space="preserve">
+    <value>Octagon</value>
+  </data>
+  <data name="BasicShapeKind_Parallelogram" xml:space="preserve">
+    <value>Parallelogram</value>
+  </data>
+  <data name="BasicShapeKind_RightTriangle" xml:space="preserve">
+    <value>Right triangle</value>
+  </data>
+  <data name="BasicShapeKind_SmileyFace" xml:space="preserve">
+    <value>Smiley face</value>
+  </data>
+  <data name="BasicShapeKind_Sun" xml:space="preserve">
+    <value>Sun</value>
+  </data>
+  <data name="BasicShapeKind_Teardrop" xml:space="preserve">
+    <value>Teardrop</value>
+  </data>
+  <data name="BasicShapeKind_Trapezoid" xml:space="preserve">
+    <value>Trapezoid</value>
+  </data>
+  <data name="BasicShapeKind_Wave" xml:space="preserve">
+    <value>Wave</value>
+  </data>
+  <data name="BlockArrowKind_Chevron" xml:space="preserve">
+    <value>Chevron</value>
+  </data>
+  <data name="BlockArrowKind_Down" xml:space="preserve">
+    <value>Down</value>
+  </data>
+  <data name="BlockArrowKind_Left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="BlockArrowKind_LeftRight" xml:space="preserve">
+    <value>Left-right</value>
+  </data>
+  <data name="BlockArrowKind_LeftRightUp" xml:space="preserve">
+    <value>Left-right-up</value>
+  </data>
+  <data name="BlockArrowKind_Notched" xml:space="preserve">
+    <value>Notched right</value>
+  </data>
+  <data name="BlockArrowKind_Pentagon" xml:space="preserve">
+    <value>Pentagon</value>
+  </data>
+  <data name="BlockArrowKind_Quad" xml:space="preserve">
+    <value>Quad</value>
+  </data>
+  <data name="BlockArrowKind_Right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="BlockArrowKind_Striped" xml:space="preserve">
+    <value>Striped right</value>
+  </data>
+  <data name="BlockArrowKind_Up" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="BlockArrowKind_UpDown" xml:space="preserve">
+    <value>Up-down</value>
+  </data>
+  <data name="BlockArrowShape" xml:space="preserve">
+    <value>Block Arrow</value>
+  </data>
+  <data name="BlockArrowShape_LibraryDescription" xml:space="preserve">
+    <value>Filled arrows: right, left, up, down, double, four-way, three-way, notched, striped, pentagon and chevron (block arrow, chevron, home plate)</value>
+  </data>
+  <data name="BracketKind_BracePair" xml:space="preserve">
+    <value>Brace pair</value>
+  </data>
+  <data name="BracketKind_BracketPair" xml:space="preserve">
+    <value>Bracket pair</value>
+  </data>
+  <data name="BracketKind_LeftBrace" xml:space="preserve">
+    <value>Left brace</value>
+  </data>
+  <data name="BracketKind_LeftBracket" xml:space="preserve">
+    <value>Left bracket</value>
+  </data>
+  <data name="BracketKind_RightBrace" xml:space="preserve">
+    <value>Right brace</value>
+  </data>
+  <data name="BracketKind_RightBracket" xml:space="preserve">
+    <value>Right bracket</value>
+  </data>
+  <data name="BracketShape" xml:space="preserve">
+    <value>Bracket</value>
+  </data>
+  <data name="BracketShape_LibraryDescription" xml:space="preserve">
+    <value>Square brackets with rounded corners and curly braces, single or in pairs (bracket, brace, parenthesis)</value>
+  </data>
+  <data name="CalloutCornerRadius_Description" xml:space="preserve">
+    <value>The corner radius of a rounded rectangle callout</value>
+  </data>
+  <data name="CalloutKind_Cloud" xml:space="preserve">
+    <value>Thought cloud</value>
+  </data>
+  <data name="CalloutKind_Ellipse" xml:space="preserve">
+    <value>Oval</value>
+  </data>
+  <data name="CalloutKind_Rectangle" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="CalloutKind_RoundedRectangle" xml:space="preserve">
+    <value>Rounded rectangle</value>
+  </data>
+  <data name="CalloutShape" xml:space="preserve">
+    <value>Callout</value>
+  </data>
+  <data name="CalloutShape_LibraryDescription" xml:space="preserve">
+    <value>Speech bubbles with a tail you can drag in the preview: rectangle, rounded rectangle, oval and thought cloud (speech bubble, balloon, callout)</value>
+  </data>
+  <data name="CornerRadius" xml:space="preserve">
+    <value>Corner radius</value>
+  </data>
+  <data name="CornerRectShape" xml:space="preserve">
+    <value>Styled Corner Rectangle</value>
+  </data>
+  <data name="CornerRectShape_LibraryDescription" xml:space="preserve">
+    <value>A rectangle whose corners are rounded, snipped, scooped or notched, each by its own size (rounded rectangle, snip corner, plaque)</value>
+  </data>
+  <data name="CornerSize" xml:space="preserve">
+    <value>Corner size</value>
+  </data>
+  <data name="CornerSize_Description" xml:space="preserve">
+    <value>The size of each corner. A corner set to 0 stays square.</value>
+  </data>
+  <data name="CornerStyle" xml:space="preserve">
+    <value>Corner style</value>
+  </data>
+  <data name="CornerStyle_Notch" xml:space="preserve">
+    <value>Notch</value>
+  </data>
+  <data name="CornerStyle_Round" xml:space="preserve">
+    <value>Round</value>
+  </data>
+  <data name="CornerStyle_Scoop" xml:space="preserve">
+    <value>Scoop</value>
+  </data>
+  <data name="CornerStyle_Snip" xml:space="preserve">
+    <value>Snip</value>
+  </data>
+  <data name="Curl" xml:space="preserve">
+    <value>Curl</value>
+  </data>
+  <data name="Curl_Description" xml:space="preserve">
+    <value>The size of the curls, as a percentage of the bracket's height</value>
+  </data>
+  <data name="Curvature" xml:space="preserve">
+    <value>Curvature</value>
+  </data>
+  <data name="Curvature_Description" xml:space="preserve">
+    <value>Bends the line sideways. At 100% its middle moves by half the distance between the points.</value>
+  </data>
+  <data name="EndAngle" xml:space="preserve">
+    <value>End angle</value>
+  </data>
+  <data name="EndHead" xml:space="preserve">
+    <value>End head</value>
+  </data>
+  <data name="EndPoint" xml:space="preserve">
+    <value>End point</value>
+  </data>
+  <data name="EquationKind_Divide" xml:space="preserve">
+    <value>Divide</value>
+  </data>
+  <data name="EquationKind_Equal" xml:space="preserve">
+    <value>Equal</value>
+  </data>
+  <data name="EquationKind_Minus" xml:space="preserve">
+    <value>Minus</value>
+  </data>
+  <data name="EquationKind_Multiply" xml:space="preserve">
+    <value>Multiply</value>
+  </data>
+  <data name="EquationKind_NotEqual" xml:space="preserve">
+    <value>Not equal</value>
+  </data>
+  <data name="EquationKind_Plus" xml:space="preserve">
+    <value>Plus</value>
+  </data>
+  <data name="EquationShape" xml:space="preserve">
+    <value>Equation Shape</value>
+  </data>
+  <data name="EquationShape_LibraryDescription" xml:space="preserve">
+    <value>Plus, minus, multiply, divide, equal and not equal signs (math, operator)</value>
+  </data>
+  <data name="EquationThickness_Description" xml:space="preserve">
+    <value>The thickness of the strokes, as a percentage of the shorter side</value>
+  </data>
+  <data name="ExtensionDisplayName" xml:space="preserve">
+    <value>Slide Shapes</value>
+  </data>
+  <data name="FlowchartKind_AlternateProcess" xml:space="preserve">
+    <value>Alternate process</value>
+  </data>
+  <data name="FlowchartKind_Card" xml:space="preserve">
+    <value>Card</value>
+  </data>
+  <data name="FlowchartKind_Collate" xml:space="preserve">
+    <value>Collate</value>
+  </data>
+  <data name="FlowchartKind_Connector" xml:space="preserve">
+    <value>Connector</value>
+  </data>
+  <data name="FlowchartKind_Data" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="FlowchartKind_Decision" xml:space="preserve">
+    <value>Decision</value>
+  </data>
+  <data name="FlowchartKind_Delay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="FlowchartKind_DirectAccessStorage" xml:space="preserve">
+    <value>Direct access storage</value>
+  </data>
+  <data name="FlowchartKind_Display" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="FlowchartKind_Document" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="FlowchartKind_Extract" xml:space="preserve">
+    <value>Extract</value>
+  </data>
+  <data name="FlowchartKind_InternalStorage" xml:space="preserve">
+    <value>Internal storage</value>
+  </data>
+  <data name="FlowchartKind_MagneticDisk" xml:space="preserve">
+    <value>Magnetic disk</value>
+  </data>
+  <data name="FlowchartKind_ManualInput" xml:space="preserve">
+    <value>Manual input</value>
+  </data>
+  <data name="FlowchartKind_ManualOperation" xml:space="preserve">
+    <value>Manual operation</value>
+  </data>
+  <data name="FlowchartKind_Merge" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="FlowchartKind_MultiDocument" xml:space="preserve">
+    <value>Multidocument</value>
+  </data>
+  <data name="FlowchartKind_OffPageConnector" xml:space="preserve">
+    <value>Off-page connector</value>
+  </data>
+  <data name="FlowchartKind_Or" xml:space="preserve">
+    <value>Or</value>
+  </data>
+  <data name="FlowchartKind_PredefinedProcess" xml:space="preserve">
+    <value>Predefined process</value>
+  </data>
+  <data name="FlowchartKind_Preparation" xml:space="preserve">
+    <value>Preparation</value>
+  </data>
+  <data name="FlowchartKind_Process" xml:space="preserve">
+    <value>Process</value>
+  </data>
+  <data name="FlowchartKind_PunchedTape" xml:space="preserve">
+    <value>Punched tape</value>
+  </data>
+  <data name="FlowchartKind_SequentialAccessStorage" xml:space="preserve">
+    <value>Sequential access storage</value>
+  </data>
+  <data name="FlowchartKind_Sort" xml:space="preserve">
+    <value>Sort</value>
+  </data>
+  <data name="FlowchartKind_StoredData" xml:space="preserve">
+    <value>Stored data</value>
+  </data>
+  <data name="FlowchartKind_SummingJunction" xml:space="preserve">
+    <value>Summing junction</value>
+  </data>
+  <data name="FlowchartKind_Terminator" xml:space="preserve">
+    <value>Terminator</value>
+  </data>
+  <data name="FlowchartShape" xml:space="preserve">
+    <value>Flowchart</value>
+  </data>
+  <data name="FlowchartShape_LibraryDescription" xml:space="preserve">
+    <value>Flowchart symbols: process, decision, data, document, terminator, connector and more (flowchart, diagram)</value>
+  </data>
+  <data name="HeadLength" xml:space="preserve">
+    <value>Head length</value>
+  </data>
+  <data name="HeadLength_Description" xml:space="preserve">
+    <value>The length of the head, as a percentage of its width</value>
+  </data>
+  <data name="HeadSize" xml:space="preserve">
+    <value>Head size</value>
+  </data>
+  <data name="HeadSize_Description" xml:space="preserve">
+    <value>The width of the heads, as a percentage of the line thickness</value>
+  </data>
+  <data name="HeadWidth" xml:space="preserve">
+    <value>Head width</value>
+  </data>
+  <data name="HeadWidth_Description" xml:space="preserve">
+    <value>The width of the head, as a percentage of the box across the arrow. In arrows with several heads, 100% is 45% of the shorter side.</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Height</value>
+  </data>
+  <data name="InnerRadius" xml:space="preserve">
+    <value>Inner radius</value>
+  </data>
+  <data name="InnerRadius_Description" xml:space="preserve">
+    <value>How deep the star is cut between its points, as a percentage of the outer radius</value>
+  </data>
+  <data name="Irregularity" xml:space="preserve">
+    <value>Irregularity</value>
+  </data>
+  <data name="Irregularity_Description" xml:space="preserve">
+    <value>Varies the length and angle of each point at random, for a burst</value>
+  </data>
+  <data name="KeepAspectRatio" xml:space="preserve">
+    <value>Keep aspect ratio</value>
+  </data>
+  <data name="KeepAspectRatio_Description" xml:space="preserve">
+    <value>Keeps the shape regular and fits it inside the box. Turn it off to stretch the shape to fill the box.</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Kind</value>
+  </data>
+  <data name="LibraryGroup" xml:space="preserve">
+    <value>Slide Shapes</value>
+  </data>
+  <data name="LibraryGroup_Description" xml:space="preserve">
+    <value>Shapes from presentation software: arrows, callouts, stars, flowcharts and more</value>
+  </data>
+  <data name="LineArrowShape" xml:space="preserve">
+    <value>Line Arrow</value>
+  </data>
+  <data name="LineArrowShape_LibraryDescription" xml:space="preserve">
+    <value>A straight or curved line between two points with arrowheads, whose ends can be dragged in the preview (arrow, line, connector, pointer)</value>
+  </data>
+  <data name="LineThickness" xml:space="preserve">
+    <value>Line thickness</value>
+  </data>
+  <data name="Points" xml:space="preserve">
+    <value>Points</value>
+  </data>
+  <data name="PolygonShape" xml:space="preserve">
+    <value>Polygon</value>
+  </data>
+  <data name="PolygonShape_LibraryDescription" xml:space="preserve">
+    <value>A regular polygon with any number of sides and rounded corners (triangle, pentagon, hexagon, octagon)</value>
+  </data>
+  <data name="Rotation" xml:space="preserve">
+    <value>Rotation</value>
+  </data>
+  <data name="RoundCaps" xml:space="preserve">
+    <value>Round caps</value>
+  </data>
+  <data name="RoundCaps_Description" xml:space="preserve">
+    <value>Rounds the ends that have no head</value>
+  </data>
+  <data name="RoundedEnds" xml:space="preserve">
+    <value>Rounded ends</value>
+  </data>
+  <data name="RoundedEnds_Description" xml:space="preserve">
+    <value>Rounds both ends of a block arc</value>
+  </data>
+  <data name="Seed" xml:space="preserve">
+    <value>Seed</value>
+  </data>
+  <data name="ShaftThickness" xml:space="preserve">
+    <value>Shaft thickness</value>
+  </data>
+  <data name="ShaftThickness_Description" xml:space="preserve">
+    <value>The thickness of the shaft, as a percentage of the head width</value>
+  </data>
+  <data name="Sides" xml:space="preserve">
+    <value>Sides</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="StarShape" xml:space="preserve">
+    <value>Star / Burst</value>
+  </data>
+  <data name="StarShape_LibraryDescription" xml:space="preserve">
+    <value>Stars with any number of points, and irregular bursts (star, explosion, seal, starburst)</value>
+  </data>
+  <data name="StartAngle" xml:space="preserve">
+    <value>Start angle</value>
+  </data>
+  <data name="StartAngle_Description" xml:space="preserve">
+    <value>Measured clockwise from 12 o'clock</value>
+  </data>
+  <data name="StartHead" xml:space="preserve">
+    <value>Start head</value>
+  </data>
+  <data name="StartPoint" xml:space="preserve">
+    <value>Start point</value>
+  </data>
+  <data name="SweepAngle" xml:space="preserve">
+    <value>Sweep angle</value>
+  </data>
+  <data name="SweepAngle_Description" xml:space="preserve">
+    <value>How far the arc runs clockwise from the start angle. Negative values run counterclockwise.</value>
+  </data>
+  <data name="TailTip" xml:space="preserve">
+    <value>Tail tip</value>
+  </data>
+  <data name="TailTip_Description" xml:space="preserve">
+    <value>Where the tail points, from the centre of the bubble. Drag the handle in the preview to move it.</value>
+  </data>
+  <data name="TailWidth" xml:space="preserve">
+    <value>Tail width</value>
+  </data>
+  <data name="Thickness" xml:space="preserve">
+    <value>Thickness</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Width</value>
+  </data>
+</root>

@@ -1,8 +1,11 @@
 bin/
 obj/
-artifacts/
-*.user
-.DS_Store
-.vs/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
 .idea/
-.test/
+.vs/
+*.user
+*.DotSettings.user
+.DS_Store
+TestResults/
