@@ -1,5 +1,6 @@
 using System.Text.Json.Nodes;
 using Beutl.Animation;
+using Beutl.Animation.Easings;
 using Beutl.Engine;
 using Beutl.Extensibility;
 using Beutl.Extensions.SlideShapes.Geometries;
@@ -30,6 +31,9 @@ public class EditingTests
         typeof(ArcGeometry), typeof(BlockArrowGeometry), typeof(LineArrowGeometry), typeof(CalloutGeometry),
         typeof(EquationGeometry), typeof(FlowchartGeometry), typeof(BracketGeometry),
     ];
+
+    private static readonly Easing[] s_easingsThatCannotBeCut =
+        [new HoldEasing(), new CubicEaseInOut(), new SpringEasing(1, 50, 5)];
 
     [Test]
     public void TheTailHandleSitsOnTheTipAndEditsIt()
@@ -130,6 +134,108 @@ public class EditingTests
         Assert.That(keyFrames[1].Value.Value, Is.EqualTo(270).Within(0.01));
         Assert.That(keyFrames[0].Value.Value, Is.EqualTo(90));
         Assert.That(keyFrames[2].Value.Value, Is.EqualTo(270));
+    }
+
+    [TestCase("start")]
+    [TestCase("end")]
+    public void AnArcHandleThatAddsAKeyFrameLeavesTheRestOfTheMovement(string id)
+    {
+        var pie = new ArcShape();
+        KeyFrameAnimation<float> start = Animate(pie.StartAngle, 0, 90, new SplineEasing(0.42f, 0, 0.58f, 1));
+        KeyFrameAnimation<float> sweep = Animate(pie.SweepAngle, 90, 270, new SplineEasing(0.1f, 0.9f, 0.3f, 1));
+        HeadlessScene.Create(pie);
+        float[] startBefore = Sample(start);
+        float[] sweepBefore = Sample(sweep);
+
+        DragAwayAndBack(pie, id, MediaTime.FromSeconds(1.5));
+
+        Assert.That(start.KeyFrames, Has.Count.EqualTo(id == "start" ? 3 : 2));
+        Assert.That(sweep.KeyFrames, Has.Count.EqualTo(3));
+        Assert.That(Sample(start), Is.EqualTo(startBefore).Within(0.5));
+        Assert.That(Sample(sweep), Is.EqualTo(sweepBefore).Within(0.5));
+    }
+
+    [Test]
+    public void TheBendHandleThatAddsAKeyFrameLeavesTheRestOfTheMovement()
+    {
+        var arrow = new LineArrowShape();
+        KeyFrameAnimation<float> bend = Animate(arrow.Curvature, -50, 50, new SplineEasing(0.42f, 0, 0.58f, 1));
+        HeadlessScene.Create(arrow);
+        float[] before = Sample(bend);
+
+        DragAwayAndBack(arrow, "bend", MediaTime.FromSeconds(1.5));
+
+        Assert.That(bend.KeyFrames, Has.Count.EqualTo(3));
+        Assert.That(Sample(bend), Is.EqualTo(before).Within(0.5));
+    }
+
+    // One part of a steep S cannot be a spline easing, so the movement stays only about as it was.
+    [TestCase(0.87f, 0.13f, 5)]
+    [TestCase(1, 0, 22)]
+    public void ASteepSplineCanBeCutOnEveryFrame(float x1, float x2, float tolerance)
+    {
+        for (int frame = 31; frame < 90; frame++)
+        {
+            var arrow = new LineArrowShape();
+            KeyFrameAnimation<float> bend = Animate(arrow.Curvature, -50, 50, new SplineEasing(x1, 0, x2, 1));
+            HeadlessScene.Create(arrow);
+            float[] before = Sample(bend);
+
+            DragAwayAndBack(arrow, "bend", MediaTime.FromFrames(frame, new Rational(30)));
+
+            Assert.That(bend.KeyFrames, Has.Count.EqualTo(3));
+            Assert.That(Sample(bend), Is.EqualTo(before).Within(tolerance), $"Cut on frame {frame}");
+        }
+    }
+
+    [TestCaseSource(nameof(s_easingsThatCannotBeCut))]
+    public void BothPartsOfAnEasingThatCannotBeCutMoveAsTheWholeDid(Easing easing)
+    {
+        var arrow = new LineArrowShape();
+        KeyFrameAnimation<float> bend = Animate(arrow.Curvature, -50, 50, easing);
+        HeadlessScene.Create(arrow);
+
+        DragAwayAndBack(arrow, "bend", MediaTime.FromSeconds(1.5));
+
+        Assert.That(bend.KeyFrames, Has.Count.EqualTo(3));
+        Easing added = bend.KeyFrames[1].Easing.Value;
+        Assert.That(added.ValuesEqual(easing), Is.True);
+        Assert.That(bend.KeyFrames[2].Easing.Value, Is.SameAs(easing));
+        // One with parameters is a copy, so that editing one part leaves the other alone.
+        if (easing.ParameterNames.Count > 0)
+            Assert.That(added, Is.Not.SameAs(easing));
+    }
+
+    [TestCase(0.5, 0)]
+    [TestCase(3.5, 2)]
+    public void AKeyFrameAddedOutsideTheOthersLeavesTheirEasings(double seconds, int index)
+    {
+        var arrow = new LineArrowShape();
+        var easing = new SplineEasing(0.42f, 0, 0.58f, 1);
+        KeyFrameAnimation<float> bend = Animate(arrow.Curvature, -50, 50, easing);
+        HeadlessScene.Create(arrow);
+        IKeyFrame[] others = bend.KeyFrames.ToArray();
+
+        DragAwayAndBack(arrow, "bend", MediaTime.FromSeconds(seconds));
+
+        Assert.That(bend.KeyFrames, Has.Count.EqualTo(3));
+        Assert.That(bend.KeyFrames[index].Easing.Value.ValuesEqual(new SplineEasing()), Is.True);
+        Assert.That(others.Select(key => key.Easing.Value), Is.All.SameAs(easing));
+    }
+
+    [Test]
+    public void TheMoveThatAddsAKeyFrameRedrawsThePreview()
+    {
+        var arrow = new LineArrowShape();
+        Animate(arrow.Curvature, -50, 50, new LinearEasing());
+        Scene scene = HeadlessScene.Create(arrow);
+        int edits = 0;
+        scene.Edited += (_, _) => edits++;
+
+        arrow.BeginEditingHandleDrag("bend", new EditingHandleQuery(MediaTime.FromSeconds(1.5)))(new Point(200, 121));
+
+        // The host draws the frame again on every edit of the scene.
+        Assert.That(edits, Is.Positive);
     }
 
     [Test]
@@ -250,5 +356,41 @@ public class EditingTests
         Assert.That(((BracketShape)objects[10]).Kind.Value, Is.EqualTo(BracketKind.RightBrace));
         Assert.That(((BracketShape)objects[10]).Thickness.Value, Is.EqualTo(4));
         Assert.That(((BasicShape)objects[0]).Fill.Value, Is.InstanceOf<SolidColorBrush>());
+    }
+
+    // Moves the property from one value to the other between 1 and 3 seconds.
+    private static KeyFrameAnimation<float> Animate(IExpressionProperty<float> property, float from, float to, Easing easing)
+    {
+        var animation = new KeyFrameAnimation<float>();
+        foreach ((double seconds, float value) in new[] { (1.0, from), (3.0, to) })
+        {
+            animation.KeyFrames.Add(new KeyFrame<float>
+            {
+                KeyTime = { Value = MediaTime.FromSeconds(seconds) },
+                Value = { Value = value },
+                Easing = { Value = easing },
+            });
+        }
+
+        property.SetKeyFrameAnimation(animation);
+        return animation;
+    }
+
+    // Adds a keyframe with the value the property has at that time anyway.
+    private static void DragAwayAndBack(IEditingHandleProvider shape, string id, MediaTime time)
+    {
+        var query = new EditingHandleQuery(time);
+        Point position = shape.GetEditingHandles(query).Single(handle => handle.Id == id).Position;
+        Action<Point> drag = shape.BeginEditingHandleDrag(id, query);
+
+        drag(new Point(position.X + 20, position.Y + 30));
+        drag(position);
+    }
+
+    // What the animation makes on each frame of the first four seconds.
+    private static float[] Sample(KeyFrameAnimation<float> animation)
+    {
+        var rate = new Rational(30);
+        return Enumerable.Range(0, 121).Select(frame => animation.Interpolate(MediaTime.FromFrames(frame, rate))).ToArray();
     }
 }
