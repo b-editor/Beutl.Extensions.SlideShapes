@@ -1,6 +1,8 @@
+using Beutl.Composition;
 using Beutl.Extensions.SlideShapes.Geometries;
 using Beutl.Extensions.SlideShapes.Shapes;
 using Beutl.Graphics;
+using Beutl.Graphics.Shapes;
 using Beutl.Media;
 
 namespace Beutl.Extensions.SlideShapes.Tests;
@@ -103,6 +105,44 @@ public class RenderTests
         Assert.That(IsDrawn(frame, 1246, 635), Is.True, "the head, 15 px short of its tip");
         Assert.That(IsDrawn(frame, 960, 400), Is.False);
         Assert.That(IsDrawn(frame, 960 - 320, 540 - 100), Is.False, "before the start");
+    }
+
+    // Beutl puts the line of a gradient on the preview where the outline of a shape is, moved by its pen alone.
+    [Test]
+    public void TheOutlineOfALineArrowIsWhereItIsDrawn()
+    {
+        var arrow = new LineArrowShape();
+        arrow.StartPoint.Value = new Point(-100, -50);
+        arrow.EndPoint.Value = new Point(300, 150);
+
+        using var resource = (Shape.Resource)arrow.ToResource(CompositionContext.Default);
+        Rect outline = resource.GetGeometry()!.Bounds;
+        using Bitmap frame = Render(arrow);
+
+        // The box is centred on the frame, and its right and bottom halves reach as far as the head.
+        float left = 960 - outline.Right / 2;
+        float top = 540 - outline.Bottom / 2;
+        Assert.That(outline.Left, Is.GreaterThan(0));
+        Assert.That(FindDrawnBounds(frame), Is.EqualTo(new[] { left + outline.Left, top + outline.Top, left + outline.Right, top + outline.Bottom }).Within(2));
+    }
+
+    private static float[] FindDrawnBounds(Bitmap frame)
+    {
+        int left = frame.Width, top = frame.Height, right = 0, bottom = 0;
+        for (int y = 0; y < frame.Height; y++)
+        {
+            for (int x = 0; x < frame.Width; x++)
+            {
+                if (!HeadlessScene.IsDrawn(HeadlessScene.GetPixel(frame, x, y))) continue;
+
+                left = Math.Min(left, x);
+                top = Math.Min(top, y);
+                right = Math.Max(right, x + 1);
+                bottom = Math.Max(bottom, y + 1);
+            }
+        }
+
+        return [left, top, right, bottom];
     }
 
     [Test]
