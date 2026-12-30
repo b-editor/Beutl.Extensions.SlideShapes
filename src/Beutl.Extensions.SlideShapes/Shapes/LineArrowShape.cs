@@ -58,18 +58,6 @@ public sealed partial class LineArrowShape : Shape, IEditingHandleProvider
     [Display(Name = nameof(Strings.RoundCaps), Description = nameof(Strings.RoundCaps_Description), ResourceType = typeof(Strings))]
     public IExpressionProperty<bool> RoundCaps { get; } = Property.CreateAnimatable(false);
 
-    // The content is drawn shifted by this much, so that the origin lands in the middle of the measured box.
-    private static Vector GetContentOffset(Rect bounds, float strokeOffset)
-    {
-        return new Vector(HalfExtent(bounds.Left, bounds.Right) + strokeOffset, HalfExtent(bounds.Top, bounds.Bottom) + strokeOffset);
-    }
-
-    private static float HalfExtent(float min, float max)
-    {
-        float extent = Math.Max(MathF.Abs(PathKit.Sanitize(min)), MathF.Abs(PathKit.Sanitize(max)));
-        return Math.Max(extent, 0.5f);
-    }
-
     private (Point Start, Point End, float Curvature, Vector Offset) EvaluateLayout(MediaTime time)
     {
         var context = new EvaluationContext(time);
@@ -78,7 +66,6 @@ public sealed partial class LineArrowShape : Shape, IEditingHandleProvider
         float curvature = Curvature.Evaluate(context);
         using SKPath path = LineArrowGeometry.Build(start, end, curvature, Thickness.Evaluate(context),
             StartHead.Evaluate(context), EndHead.Evaluate(context), HeadSize.Evaluate(context), RoundCaps.Evaluate(context));
-        SKRect bounds = path.TightBounds;
 
         float strokeOffset = 0;
         if (Pen.Evaluate(context) is { } pen)
@@ -86,8 +73,9 @@ public sealed partial class LineArrowShape : Shape, IEditingHandleProvider
             strokeOffset = PenHelper.GetRealThickness(pen.StrokeAlignment.Evaluate(context), pen.Thickness.Evaluate(context));
         }
 
-        var rect = new Rect(bounds.Left, bounds.Top, bounds.Width, bounds.Height);
-        return (start, end, curvature, GetContentOffset(rect, strokeOffset));
+        // The content is drawn shifted by this much, so that the origin lands in the middle of the measured box.
+        Vector offset = LineArrowGeometry.FindBoxOrigin(path.TightBounds) + new Vector(strokeOffset, strokeOffset);
+        return (start, end, curvature, offset);
     }
 
     public IReadOnlyList<EditingHandle> GetEditingHandles(EditingHandleQuery query)
@@ -155,34 +143,20 @@ public sealed partial class LineArrowShape : Shape, IEditingHandleProvider
 
             bool changed = false;
             ResourceReconciler.ReconcileResource(context, _geometry, ref _geometryResource, ref changed);
+            ((LineArrowGeometry.Resource)_geometryResource!).IsBoxed = true;
             if (changed)
                 Version++;
         }
 
-        private Vector GetOffset(Geometry.Resource geometry)
-        {
-            return GetContentOffset(geometry.Bounds, SlideShape.GetStrokeOffset(Pen));
-        }
-
         protected override Size MeasureCore(Size availableSize)
         {
-            if (GetGeometry() is not { } geometry)
+            if (GetGeometry() is not LineArrowGeometry.Resource geometry)
                 return default;
 
-            Vector offset = GetOffset(geometry);
-            return new Size(offset.X * 2, offset.Y * 2);
-        }
-
-        protected override void OnDraw(GraphicsContext2D context)
-        {
-            if (GetGeometry() is not { } geometry)
-                return;
-
-            Vector offset = GetOffset(geometry);
-            using (context.PushTransform(Matrix.CreateTranslation(offset.X, offset.Y)))
-            {
-                context.DrawGeometry(geometry, Fill, Pen);
-            }
+            // Reading the bounds builds the outline, which finds the origin.
+            _ = geometry.Bounds;
+            var size = new Size(geometry.BoxOrigin.X * 2, geometry.BoxOrigin.Y * 2);
+            return size.Inflate(SlideShape.GetStrokeOffset(Pen));
         }
 
         partial void PreDispose(bool disposing)

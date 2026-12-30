@@ -173,6 +173,20 @@ public sealed partial class LineArrowGeometry : Geometry
         }
     }
 
+    /// <summary>
+    /// Where the origin lies from the corner of the smallest box around <paramref name="bounds"/> that is centred on it.
+    /// </summary>
+    internal static Vector FindBoxOrigin(SKRect bounds)
+    {
+        return new Vector(HalfExtent(bounds.Left, bounds.Right), HalfExtent(bounds.Top, bounds.Bottom));
+    }
+
+    private static float HalfExtent(float min, float max)
+    {
+        float extent = Math.Max(MathF.Abs(PathKit.Sanitize(min)), MathF.Abs(PathKit.Sanitize(max)));
+        return Math.Max(extent, 0.5f);
+    }
+
     // How far the line stops short of its end, so that it ends inside the head rather than poking out of it.
     private static float Trim(ArrowHeadStyle style, float length, float thickness, float width)
     {
@@ -279,9 +293,24 @@ public sealed partial class LineArrowGeometry : Geometry
 
     public partial class Resource
     {
+        /// <summary>
+        /// Lays the outline out from the corner of the box around the origin, which a <see cref="Shapes.LineArrowShape"/>
+        /// draws. Beutl puts the line of a gradient on a shape where its outline is.
+        /// </summary>
+        internal bool IsBoxed { get; set; }
+
+        /// <summary>The origin in a boxed outline, known once the outline is built.</summary>
+        internal Vector BoxOrigin { get; private set; }
+
         public override void ApplyTo(IGeometryContext context)
         {
             using SKPath path = Build(StartPoint, EndPoint, Curvature, Thickness, StartHead, EndHead, HeadSize, RoundCaps);
+            if (IsBoxed)
+            {
+                BoxOrigin = FindBoxOrigin(path.TightBounds);
+                path.Transform(SKMatrix.CreateTranslation(BoxOrigin.X, BoxOrigin.Y));
+            }
+
             PathKit.Emit(path, context);
         }
     }
